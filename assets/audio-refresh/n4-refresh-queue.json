@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "updated": "2026-12-14",
+  "authorization": "User requested adding any missed N4 card audio to the existing reset-time refresh queue.",
+  "status": "queued for December 28 audio refresh",
+  "scheduled_automation_id": "refresh-anki-example-audio",
+  "decks": [
+    {
+      "deck": "JLPT N4",
+      "package": "decks/JLPT N4.apkg",
+      "snapshot_sha256": "d3c00d2cfd27fe016af6c62d3e5f0d555530addc6208d3d9354e8936e9125dea",
+      "notes": 1150,
+      "cards": 2300,
+      "word_references": 1150,
+      "example_references": 2300,
+      "unique_example_files": 2257,
+      "missing_media_references": 0,
+      "n3_blocker_sentence_matches": 0,
+      "action": "audit all current word and example recordings for omissions, corruption, provenance and outstanding quality defects; repair only missing or failed recordings"
+    },
+    {
+      "deck": "N4 Emergency Practice",
+      "package": "decks/N4 Emergency Practice.apkg",
+      "snapshot_sha256": "94562e0317e43bb56d17ba4873b6262378d757c6277a87c4fc46caa917611ac9",
+      "notes": 79,
+      "cards": 158,
+      "word_references": 79,
+      "example_references": 158,
+      "unique_example_files": 158,
+      "missing_media_references": 0,
+      "n3_blocker_sentence_matches": 0,
+      "action": "audit all current word and example recordings for omissions, corruption, provenance and outstanding quality defects; repair only missing or failed recordings"
+    }
+  ],
+  "confirmed_or_suspected_jobs": [],
+  "audit_on_run": true,
+  "checks": [
+    "Re-inventory the then-current canonical packages; do not assume this snapshot is still current.",
+    "Check missing fields, clip counts, unresolved media, corrupt/empty audio and native word/example playback references.",
+    "Review N4 and Emergency reports and any current or newly reported pronunciation, truncation, edge/tail or poor-audio cases, even when filenames already indicate ElevenLabs.",
+    "Cross-check N3 blockers and exact-sentence duplicates by final audio hash; a shared sentence does not prove a shared defect.",
+    "Queue any missed, unresolved, failed or unverified recording found; deduplicate verified identical sentence audio across decks."
+  ],
+  "repair_policy": {
+    "examples": "Use independently generated and verified ElevenLabs Japanese sentences, reusing exact verified existing clips when appropriate.",
+    "words": "Preserve healthy original word recordings; repair only missing or broken word clips with the established kana-based gTTS method.",
+    "release": "Preserve note/card/model/deck identities and scheduling; use new filenames for changed media; verify final packaged audio before replacing usable recordings.",
+    "live_anki": "Do not import or sync automatically. A correct export does not establish the live collection has received it."
+  },
+  "source_reports": [
+    "assets/audio-refresh/n4-2026-11-28.json",
+    "assets/audio-refresh/n4-pop-repair-2026-11-28.json",
+    "assets/audio-refresh/word-audio-restoration-2026-11-28.json",
+    "assets/emergency-practice/new-audio-2026-12-01.json",
+    "assets/emergency-practice/new-audio-2026-12-01-batch2.json"
+  ],
+  "confirmed_pronunciation_repairs": [
+    {
+      "nid": 1776868952163,
+      "word": "弟",
+      "sentence": "弟は十歳です。",
+      "filename": "elevenlabs_3b9ceb37d8b0635f07bc5dc1.mp3",
+      "heard": "おとうとは、じゅうさいです。",
+      "required_tts_text": "弟はじゅっさいです。",
+      "flow_id": "FlXLH7Lp50A7zz5JL7EL",
+      "session_id": "KokVI79bnsb2GQnmm7OJ"
+    },
+    {
+      "nid": 1776868952197,
+      "word": "十",
+      "sentence": "十分待ってください。",
+      "filename": "elevenlabs_df83116716d097bfafea554a.mp3",
+      "heard": "じゅうぶんまってください。",
+      "required_tts_text": "じゅっぷん待ってください。",
+      "flow_id": "6eKhOaSv3PdDpiYl14GM",
+      "session_id": "wEWHadVCnaZlDhu0855M"
+    }
+  ],
+  "repair_details": "assets/n4-repair/audio-blockers.json"
+}

@@ -37,7 +37,7 @@ for deck in ['GENKI II Vocab.apkg', 'JLPT N5.apkg', 'JLPT N4.apkg']:
                 values = dict(zip(fields, f))
                 values['KanjiBreakdown'] = re.sub(r'<figure class="vocab-visual">.*?</figure>', '', f[7], flags=re.S)
                 template = (ROOT / 'templates/recognition_back.html').read_text()
-                template = template.replace('__RUNTIME__', runtime).replace('__TAP_GUARD__', '')
+                template = template.replace('__WORD_SPELLING__', (ROOT / 'templates/word_spelling.js').read_text()).replace('__RUNTIME__', runtime).replace('__TAP_GUARD__', '')
                 content = renderer.render(template, values).replace('class="card tappable"', 'class="card tappable has-vocab-visual"')
                 content = re.sub(r'\[sound:([^\]]+)\]', r'<a href="#" onclick="event.preventDefault();this.nextElementSibling.currentTime=0;this.nextElementSibling.play()">Play</a><audio src="\1"></audio>', content)
                 for name in re.findall(r'src="([^"<>]+)"', content):

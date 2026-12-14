@@ -1,0 +1,330 @@
+{
+  "exports": [
+    {
+      "deck": "GENKI I Vocab",
+      "notes": 660,
+      "cards": 1320,
+      "sha256": "e2e9513f10c1a63c949577f41334470b9f6b99bb07a59f7dfb45c35581730e43"
+    },
+    {
+      "deck": "GENKI II Vocab",
+      "notes": 589,
+      "cards": 1178,
+      "sha256": "8544a6cc9b0246ab80dd18d5fab1ec7dabfe4c8195c936064576436bc228190c"
+    },
+    {
+      "deck": "JLPT N4",
+      "notes": 1150,
+      "cards": 2300,
+      "sha256": "69c4bdee95431da9a4dedbae35b97d1a9f0fb780951ae7e852e0b94b06a1ecfa"
+    },
+    {
+      "deck": "JLPT N5",
+      "notes": 751,
+      "cards": 1502,
+      "sha256": "d944f4c28b59e9fd764f1fd0d8ac69be242be5c1b02140f17a25ca735e5cf7a2"
+    },
+    {
+      "deck": "N4 Emergency Practice",
+      "notes": 40,
+      "cards": 80,
+      "sha256": "36bd36795bea785a328951ffad81b040f6e6de531846021e563e655c894058bd"
+    },
+    {
+      "deck": "Quartet I Vocab",
+      "notes": 175,
+      "cards": 350,
+      "sha256": "35233f208b176b8d07e91ac9b9875c3def37b97cae6635dd7387f0de6205ab0d"
+    }
+  ],
+  "identity_and_review_scheduling_preserved": true,
+  "other_five_decks_all_fields_and_media_preserved": true,
+  "emergency_word_audio_preserved": true,
+  "emergency_reframed_art": {
+    "その前の日までに": {
+      "subject_width_fraction": 0.611,
+      "subject_height_fraction": 0.858
+    },
+    "どうぞお先に": {
+      "subject_width_fraction": 0.389,
+      "subject_height_fraction": 0.863
+    },
+    "すっかり治りました": {
+      "subject_width_fraction": 0.423,
+      "subject_height_fraction": 0.86
+    },
+    "片付けなくてもいい": {
+      "subject_width_fraction": 0.622,
+      "subject_height_fraction": 0.86
+    },
+    "止める": {
+      "subject_width_fraction": 0.53,
+      "subject_height_fraction": 0.858
+    },
+    "割る": {
+      "subject_width_fraction": 0.536,
+      "subject_height_fraction": 0.858
+    }
+  },
+  "reference_subject_height_median": 0.864,
+  "reference_sample_size": 144,
+  "emergency_sentences": {
+    "total": 80,
+    "matching_N4_recordings": 48,
+    "new_individual_recordings": 32,
+    "final_waveform_flags": 0,
+    "changed_references": 54,
+    "recordings": [
+      {
+        "sentence": "空に白い雲があります。",
+        "voice": "Nori",
+        "generation_id": "Mys11hKiawQ6XjqMY8wl",
+        "media": "elevenlabs_9c302583fabececcfb51e5d5.mp3",
+        "whisper_final": "空に白い雲があります"
+      },
+      {
+        "sentence": "今日は雲が多いです。",
+        "voice": "Hiyori",
+        "generation_id": "wPcq6oDv68hHfjUpTdtL",
+        "media": "elevenlabs_0f65d7708fd72a810766a9b4.mp3",
+        "whisper_final": "今日は雲が多いです。"
+      },
+      {
+        "sentence": "黒板の文をノートに写してください。",
+        "voice": "Nori",
+        "generation_id": "panyk0p3GFSxAwgmQCvS",
+        "media": "elevenlabs_32115a7f6cde64d86ae05ab0.mp3",
+        "whisper_final": "黒板の軍をノートに移してください",
+        "independent_scribe_on_source": "黒板の文をノートに写してください。"
+      },
+      {
+        "sentence": "友達の答えを写してはいけません。",
+        "voice": "Hiyori",
+        "generation_id": "Mbk9RFLCnRgOuZvTXjo3",
+        "media": "elevenlabs_b72a72a1079d525a75d147fd.mp3",
+        "whisper_final": "友達の答えを写してはいけません"
+      },
+      {
+        "sentence": "是非うちに来てください。",
+        "voice": "Nori",
+        "generation_id": "gxnTfCOjurQLbsKKY6li",
+        "media": "elevenlabs_99264c763214881370a87014.mp3",
+        "whisper_final": "ぜひ、うちに来てください"
+      },
+      {
+        "sentence": "是非この本を読んでください。",
+        "voice": "Hiyori",
+        "generation_id": "feCsuImj2UhnjmFdhzfB",
+        "media": "elevenlabs_792d3c62d7c5ab4e3d696a84.mp3",
+        "whisper_final": "ぜひこの本を読んでください"
+      },
+      {
+        "sentence": "友だちを映画に誘うつもりです。",
+        "voice": "Nori",
+        "generation_id": "Nw2qD6i4GrNlsJWWKNJw",
+        "media": "elevenlabs_e249ed42e742fa69707edd28.mp3",
+        "whisper_final": "友達を映画に誘うつもりです"
+      },
+      {
+        "sentence": "田中さんをパーティーに誘ってみたらどうですか。",
+        "voice": "Hiyori",
+        "generation_id": "wUZVpTm7ZtNwSMVnVN2p",
+        "media": "elevenlabs_279f749999f7adc85b84e255.mp3",
+        "whisper_final": "田中さんをパーティーに誘ってみたらどうですか"
+      },
+      {
+        "sentence": "父は今、留守です。",
+        "voice": "Nori",
+        "generation_id": "t5IEhWRz1ElLwW7Zx1MB",
+        "media": "elevenlabs_ac0940d894e011eb683ed5c6.mp3",
+        "whisper_final": "父は今、ルスです"
+      },
+      {
+        "sentence": "来週は旅行で一週間、家を留守にします。",
+        "voice": "Hiyori",
+        "generation_id": "rZ71LksmWvujR2kMEYtP",
+        "media": "elevenlabs_dfe1a8cfab316e9c1e6cc7dc.mp3",
+        "whisper_final": "来週は旅行で1週間、家をルスにします。"
+      },
+      {
+        "sentence": "来週、工場を見学します。",
+        "voice": "Nori",
+        "generation_id": "BAfIsLTxacx8sqk96kNS",
+        "media": "elevenlabs_3cc3b8e365e0f6aabbb4bc63.mp3",
+        "whisper_final": "来週工場を見学します"
+      },
+      {
+        "sentence": "学校を見学してから、ここで勉強したいと思いました。",
+        "voice": "Hiyori",
+        "generation_id": "GOtolccE28yeoaT881ld",
+        "media": "elevenlabs_16b3c14ddfadf193556028ec.mp3",
+        "whisper_final": "学校を見学してから、ここで勉強したいと思いました。"
+      },
+      {
+        "sentence": "この道は工事中です。",
+        "voice": "Nori",
+        "generation_id": "k04Spdgu5xeHzxkH0um7",
+        "media": "elevenlabs_ce6e70383fda09323c499b5e.mp3",
+        "whisper_final": "この道は工事中です"
+      },
+      {
+        "sentence": "駅の工事は来月終わります。",
+        "voice": "Hiyori",
+        "generation_id": "RawIanvjvhpDfsWgnuxn",
+        "media": "elevenlabs_2c60cfa4c70e289cda31a5fd.mp3",
+        "whisper_final": "駅の工事は来月終わります"
+      },
+      {
+        "sentence": "私はその意見に反対です。",
+        "voice": "Nori",
+        "generation_id": "WVCbDpmhSHma7qKkd8kJ",
+        "media": "elevenlabs_1ebed06cc5948b01d0e852ef.mp3",
+        "whisper_final": "私はその意見に反対です"
+      },
+      {
+        "sentence": "父は私の計画に反対しました。",
+        "voice": "Hiyori",
+        "generation_id": "sDr2cV6ejGMCQsuYkffZ",
+        "media": "elevenlabs_111a11a92a6e20cf3f7504b1.mp3",
+        "whisper_final": "父は私の計画に反対しました。"
+      },
+      {
+        "sentence": "この花はとても美しいです。",
+        "voice": "Nori",
+        "generation_id": "6OD8veJfR6DpUlGr257d",
+        "media": "elevenlabs_7ecf0e5a2e11ee91bc107857.mp3",
+        "whisper_final": "この花はとても美しいです"
+      },
+      {
+        "sentence": "山から美しい景色が見えます。",
+        "voice": "Hiyori",
+        "generation_id": "Y26fFGEG6ZMVIXNKVCRj",
+        "media": "elevenlabs_bff47b676ed8cec4691fcd1e.mp3",
+        "whisper_final": "山から美しい景色が見えます"
+      },
+      {
+        "sentence": "会議は金曜日です。その前の日までに資料を送ってください。",
+        "voice": "Nori",
+        "generation_id": "gcm3gf9tIYJLy7hhCzSf",
+        "media": "elevenlabs_19f0b13e7e757ff2ef3530ac.mp3",
+        "whisper_final": "会議は金曜日です その前の日までに資料を送ってください"
+      },
+      {
+        "sentence": "旅行は日曜日です。その前の日までに準備をしてください。",
+        "voice": "Hiyori",
+        "generation_id": "4QLwLwsmCDzd5clHp5uR",
+        "media": "elevenlabs_2bd8b1f040aa28bdd17dc940.mp3",
+        "whisper_final": "旅行は日曜日です その前の日までに準備をしてください"
+      },
+      {
+        "sentence": "どうぞお先に降りてください。",
+        "voice": "Nori",
+        "generation_id": "44WHAdzujubAgGxBzM2N",
+        "media": "elevenlabs_f081597472889ac3b0ecfba4.mp3",
+        "whisper_final": "どうぞお先に降りてください"
+      },
+      {
+        "sentence": "私はまだ食べているので、どうぞお先に。",
+        "voice": "Hiyori",
+        "generation_id": "wRK6hpOS0jJ8ic0JlYPg",
+        "media": "elevenlabs_6b52891fb5f63f4ed03b106c.mp3",
+        "whisper_final": "私はまだ食べているので、どうぞお先に"
+      },
+      {
+        "sentence": "足のけがはすっかり治りました。",
+        "voice": "Nori",
+        "generation_id": "SccrY0PrIPqT2A4Qwyax",
+        "media": "elevenlabs_b820c6ef6348829695214d5c.mp3",
+        "whisper_final": "足の毛がすっかり治りました",
+        "independent_scribe_on_source": "足のけがはすっかり治りました。"
+      },
+      {
+        "sentence": "風邪はすっかり治りましたから、明日は学校に行けます。",
+        "voice": "Hiyori",
+        "generation_id": "oxZvbs7OcM6bJetxFukP",
+        "media": "elevenlabs_2b2d302c19957044653f0c3f.mp3",
+        "whisper_final": "風はすっかり治りましたから、明日は学校に行けます。"
+      },
+      {
+        "sentence": "まだ使うので、片付けなくてもいいです。",
+        "voice": "Nori",
+        "generation_id": "I82hTr6H5KCRmXTP9jlz",
+        "media": "elevenlabs_80228dac8dc33d8544a20b52.mp3",
+        "whisper_final": "まだ使うので片付けなくてもいいです"
+      },
+      {
+        "sentence": "今日は忙しいから、部屋は片付けなくてもいいですよ。",
+        "voice": "Hiyori",
+        "generation_id": "FBBdrX1F0MmyExpwxQ10",
+        "media": "elevenlabs_fcb9cc8eec5045241b671af9.mp3",
+        "whisper_final": "今日は忙しいから部屋は片付けなくてもいいですよ"
+      },
+      {
+        "sentence": "車をここに止めてください。",
+        "voice": "Nori",
+        "generation_id": "8yXKpqPYo3EtugzF4Cfi",
+        "media": "elevenlabs_abff6daed0697e533584faf7.mp3",
+        "whisper_final": "車をここに止めてください"
+      },
+      {
+        "sentence": "入口の前に自転車を止めないでください。",
+        "voice": "Hiyori",
+        "generation_id": "dCyv2pf5CMWfKTajpq5Q",
+        "media": "elevenlabs_4432055bd254947481a8da8d.mp3",
+        "whisper_final": "入口の前に自転車を止めないでください"
+      },
+      {
+        "sentence": "皿を落として、割ってしまいました。",
+        "voice": "Nori",
+        "generation_id": "lqbyPhqGIFTe4N2EZTbu",
+        "media": "elevenlabs_eff294acc7f23d13ddd44263.mp3",
+        "whisper_final": "皿を落として割ってしまいました"
+      },
+      {
+        "sentence": "卵を二つ割ってください。",
+        "voice": "Hiyori",
+        "generation_id": "Tr1vyWQSaqLDudWMvtIE",
+        "media": "elevenlabs_197eed69110f75a3d6386263.mp3",
+        "whisper_final": "卵を2つ割ってください"
+      },
+      {
+        "sentence": "昨日、授業に遅刻しました。",
+        "voice": "Nori",
+        "generation_id": "Y8aU9Go4HkXnVQMwIZzI",
+        "media": "elevenlabs_6b76fa94c1361d8539a126d4.mp3",
+        "whisper_final": "昨日授業に遅刻しました"
+      },
+      {
+        "sentence": "授業に遅刻したことがありません。",
+        "voice": "Hiyori",
+        "generation_id": "fgLiY779HQYZOa6GFYWG",
+        "media": "elevenlabs_4c03b0114a8c133b7ed34139.mp3",
+        "whisper_final": "授業に遅刻したことがありません"
+      }
+    ]
+  },
+  "transition_checks": {
+    "widths": [
+      320,
+      375,
+      430
+    ],
+    "animation_times_ms": [
+      0,
+      140,
+      280,
+      420,
+      560
+    ],
+    "webkit": {
+      "flips": 72,
+      "multiline": 42
+    },
+    "chromium": {
+      "flips": 72,
+      "multiline": 46
+    },
+    "reported_phrase_included": true
+  },
+  "distribution": "Local package exports for import. No sync or live collection edits for this revision."
+}

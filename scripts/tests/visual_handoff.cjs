@@ -37,8 +37,8 @@ const classes = new Set();
 let released = false;
 const hooks = [];
 const visual = {tagName: 'FIGURE', querySelector: () => null};
-const answerHeading = {getBoundingClientRect: () => ({top: 100, height: 40})};
-const content = {appendChild() {}, querySelector: () => answerHeading};
+const answerHeading = {classList: {add() {}}, style: {setProperty() {}}, appendChild() {}, getBoundingClientRect: () => ({top: 100, height: 40})};
+const content = {style: {setProperty() {}}, appendChild() {}, querySelector: () => answerHeading};
 const answerKey = {textContent: '渡る|わたる', closest: () => answer};
 const answer = {
   isConnected: true, children: [visual], firstChild: visual,

@@ -1,0 +1,543 @@
+{
+  "requested": [
+    "経験",
+    "食堂",
+    "混む",
+    "港",
+    "小説",
+    "日記",
+    "夏",
+    "春",
+    "場所",
+    "濡れる",
+    "気分",
+    "案内",
+    "用意",
+    "賛成",
+    "挨拶",
+    "相談",
+    "迎えて",
+    "拾って",
+    "安全",
+    "自由",
+    "入口",
+    "丁寧",
+    "寝坊",
+    "苦い",
+    "枯れている",
+    "腕",
+    "割る",
+    "落とす",
+    "遅刻する",
+    "連絡"
+  ],
+  "skipped": [
+    {
+      "requested": "相談",
+      "existing": "相談する"
+    },
+    {
+      "requested": "苦い",
+      "existing": "苦い"
+    },
+    {
+      "requested": "割る",
+      "existing": "割る"
+    },
+    {
+      "requested": "遅刻する",
+      "existing": "遅刻する"
+    }
+  ],
+  "rows": [
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "経験",
+      "fields": [
+        "経験",
+        "けいけん",
+        "experience",
+        "Noun",
+        "いい経験になりました。<hr class=\"ex-sep\">外国で働いた経験があります。",
+        "いい 経験[けいけん]になりました。<hr class=\"ex-sep\">外国で働いた 経験[けいけん]があります。",
+        "It was a good experience.<hr class=\"ex-sep\">I have experience working abroad.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_f4be7e3541fc86ce.webp\" alt=\"Illustration of experience\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/経\"><span class=\"k-char\">経</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">11</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">sutra, longitude, pass thru</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ケイ</span>, <span class=\"k-r\">キョウ</span>, <span class=\"k-r\">キン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">へ(る)</span>, <span class=\"k-r\">た(つ)</span>, <span class=\"k-r\">たていと</span>, <span class=\"k-r\">はか(る)</span>, <span class=\"k-r\">のり</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/糸\">糸</a> (ito, silk)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/糸\">糸</a> thread, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/幺\">幺</a> short thread radical (no. 52), <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/小\">小</a> little, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/土\">土</a> soil, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/又\">又</a> or again</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/験\"><span class=\"k-char\">験</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">18</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N3</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">verification, effect, testing</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ケン</span>, <span class=\"k-r\">ゲン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">あかし</span>, <span class=\"k-r\">しるし</span>, <span class=\"k-r\">ため(す)</span>, <span class=\"k-r\">ためし</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/馬\">馬</a> (uma, horse)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/口\">口</a> mouth, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/人\">人</a> person, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/馬\">馬</a> horse</div>\n</div>",
+        "[sound:restored_gtts_3a4f5bb92888c97bb79e0090.mp3]",
+        "<audio src=\"elevenlabs_585dd7a2bc2ba8956992437a.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_4608c971e3308aefecabf56d.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " JLPT-N5 Noun work ",
+      "requested": "経験",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N5",
+      "source_word": "食堂",
+      "fields": [
+        "食堂",
+        "しょくどう",
+        "cafeteria; dining hall",
+        "Noun",
+        "大学の食堂で昼ご飯を食べます。<hr class=\"ex-sep\">会社の食堂は安くておいしいです。",
+        "大学[だいがく]の 食堂[しょくどう]で 昼[ひる]ご 飯[はん]を 食[た]べます。<hr class=\"ex-sep\">会社[かいしゃ]の 食堂[しょくどう]は 安[やす]くておいしいです。",
+        "I eat lunch at the university cafeteria.<hr class=\"ex-sep\">The company cafeteria is cheap and tasty.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_44d031740bcfab17.webp\" alt=\"Illustration of cafeteria; dining hall\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/食\"><span class=\"k-char\">食</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">9</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N4</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">eat, food</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ショク</span>, <span class=\"k-r\">ジキ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">く(う)</span>, <span class=\"k-r\">く(らう)</span>, <span class=\"k-r\">た(べる)</span>, <span class=\"k-r\">は(む)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/食\">食</a> (shoku, eat)</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/堂\"><span class=\"k-char\">堂</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">11</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N3</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">public chamber, hall</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ドウ</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/土\">土</a> (tsuchi, earth)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/口\">口</a> mouth, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/尚\">尚</a>, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/土\">土</a> soil, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/冖\">冖</a> wa-shaped crown radical (no. 14)</div>\n</div>",
+        "[sound:n5_wd_626a640fbbb578a4.mp3]",
+        ""
+      ],
+      "tags": " JLPT-N5 Noun Food ",
+      "requested": "食堂",
+      "needs_examples": true
+    },
+    {
+      "source_deck": "GENKI II Vocab",
+      "source_word": "混む",
+      "fields": [
+        "混む",
+        "こむ",
+        "to get crowded (〜が)",
+        "Godan Verb",
+        "朝は電車が混む。<hr class=\"ex-sep\">道が混んでいたから、一時間もかかりました。",
+        "朝[あさ]は 電車[でんしゃ]が 混[こ]む。<hr class=\"ex-sep\">道[みち]が 混[こ]んでいたから、 一時間[いちじかん]もかかりました。",
+        "The trains get crowded in the morning.<hr class=\"ex-sep\">The roads were crowded, so it took a whole hour.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_0e05778335e812ac.webp\" alt=\"Illustration of to get crowded (〜が)\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/混\"><span class=\"k-char\">混</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">11</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">mix, blend, confuse</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">コン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">ま(じる)</span>, <span class=\"k-r\">ま(じり)</span>, <span class=\"k-r\">ま(ざる)</span>, <span class=\"k-r\">ま(ぜる)</span>, <span class=\"k-r\">こ(む)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/水\">水</a> (mizu, water)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/氵\">氵</a> water, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/日\">日</a> day, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/比\">比</a> compare</div>\n</div>",
+        "[sound:genki2_wd_56c3572c3cd2258e.mp3]",
+        ""
+      ],
+      "tags": " genki-17 u-verb ",
+      "requested": "混む",
+      "needs_examples": true
+    },
+    {
+      "requested": "港",
+      "fields": [
+        "港",
+        "みなと",
+        "harbor; port",
+        "Noun",
+        "港に船が着きました。<hr class=\"ex-sep\">この港から島へ行く船が出ます。",
+        "港[みなと]に船が着きました。<hr class=\"ex-sep\">この 港[みなと]から島へ行く船が出ます。",
+        "A ship arrived at the harbor.<hr class=\"ex-sep\">Boats to the island leave from this port.",
+        "",
+        "",
+        ""
+      ],
+      "tags": " JLPT-N4 emergency-practice added-2026-12-01 ",
+      "source_deck": null,
+      "needs_examples": true
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "小説",
+      "fields": [
+        "小説",
+        "しょうせつ",
+        "novel",
+        "Noun",
+        "小説を読んでいます。<hr class=\"ex-sep\">この小説は有名で、映画にもなりました。",
+        "小説[しょうせつ]を読んでいます。<hr class=\"ex-sep\">この 小説[しょうせつ]は有名で、映画にもなりました。",
+        "I'm reading a novel.<hr class=\"ex-sep\">This novel is famous and was even made into a movie.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_8e67bd4d9551aaa8.webp\" alt=\"Illustration of novel\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/小\"><span class=\"k-char\">小</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">3</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N4</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">little, small</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ショウ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">ちい(さい)</span>, <span class=\"k-r\">こ</span>, <span class=\"k-r\">お</span>, <span class=\"k-r\">さ</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/小\">小</a> (shō, small)</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/説\"><span class=\"k-char\">説</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">14</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N3</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">opinion, theory, explanation</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">セツ</span>, <span class=\"k-r\">ゼイ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">と(く)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/言\">言</a> (kotoba, speech)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/言\">言</a> say, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/口\">口</a> mouth, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/并\">并</a> put together, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/儿\">儿</a> legs radical (no. 10)</div>\n</div>",
+        "[sound:restored_gtts_ed6f194db8dc117d090c7d77.mp3]",
+        "<audio src=\"elevenlabs_c4b3458c253887d2a95030c4.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_92357a81d52c24888ee4219a.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " daily-life JLPT-N4 Noun ",
+      "requested": "小説",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "GENKI II Vocab",
+      "source_word": "日記",
+      "fields": [
+        "日記",
+        "にっき",
+        "diary",
+        "Noun",
+        "毎晩日記を書きます。<hr class=\"ex-sep\">日本語で日記を書くと、いい勉強になります。",
+        "毎晩[まいばん] 日記[にっき]を 書[か]きます。<hr class=\"ex-sep\">日本語[にほんご]で 日記[にっき]を 書[か]くと、いい 勉強[べんきょう]になります。",
+        "I write in my diary every night.<hr class=\"ex-sep\">Writing a diary in Japanese is good practice.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_b17444057fe32473.webp\" alt=\"Illustration of diary\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/日\"><span class=\"k-char\">日</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">4</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N4</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">day, sun, Japan</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ニチ</span>, <span class=\"k-r\">ジツ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">ひ</span>, <span class=\"k-r\">び</span>, <span class=\"k-r\">か</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/日\">日</a> (nichi, sun)</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/記\"><span class=\"k-char\">記</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">10</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">scribe, account, narrative</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">キ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">しる(す)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/言\">言</a> (kotoba, speech)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/言\">言</a> say, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/已\">已</a> stop</div>\n</div>",
+        "[sound:genki2_wd_0a8e4dec2cd41245.mp3]",
+        ""
+      ],
+      "tags": " genki-18 noun ",
+      "requested": "日記",
+      "needs_examples": true
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "夏",
+      "fields": [
+        "夏",
+        "なつ",
+        "summer",
+        "Noun",
+        "夏は暑いです。<hr class=\"ex-sep\">夏は冷たい飲み物がおいしいです。",
+        "夏[なつ]は 暑[あつ]いです。<hr class=\"ex-sep\">夏は冷たい飲み物がおいしいです。",
+        "Summer is hot.<hr class=\"ex-sep\">Cold drinks taste great in summer.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_05f0c824d8e509d7.webp\" alt=\"Illustration of summer\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/夏\"><span class=\"k-char\">夏</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">10</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N3</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">summer</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">カ</span>, <span class=\"k-r\">ガ</span>, <span class=\"k-r\">ゲ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">なつ</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/夊\">夊</a> (suinyō, go slowly)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/一\">一</a> one, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/自\">自</a> oneself, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/夂\">夂</a> late</div>\n</div>",
+        "[sound:restored_gtts_83a64e7f335b482b6a2d9dc0.mp3]",
+        "<audio src=\"elevenlabs_5f1376c052b7931c09f0e12a.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_505dda4bc154ef06bc1bb51c.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " JLPT-N4 nature Noun ",
+      "requested": "夏",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "春",
+      "fields": [
+        "春",
+        "はる",
+        "spring",
+        "Noun",
+        "春になりました。<hr class=\"ex-sep\">春は暖かくて、花がたくさん咲きます。",
+        "春[はる]になりました。<hr class=\"ex-sep\">春は暖かくて、花がたくさん咲きます。",
+        "Spring has come.<hr class=\"ex-sep\">Spring is warm, and lots of flowers bloom.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_2c822bbb3aac7d31.webp\" alt=\"Illustration of spring\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/春\"><span class=\"k-char\">春</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">9</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N3</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">springtime, spring (season)</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">シュン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">はる</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/日\">日</a> (nichi, sun)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/一\">一</a> one, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/二\">二</a> two, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/日\">日</a> day, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/人\">人</a> person</div>\n</div>",
+        "[sound:restored_gtts_07b20b21f7c5624b58fd41d1.mp3]",
+        "<audio src=\"elevenlabs_032b3e745d07d2afea56a993.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_314e881dfe652fae04b9623c.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " JLPT-N4 nature Noun ",
+      "requested": "春",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "場所",
+      "fields": [
+        "場所",
+        "ばしょ",
+        "place; location",
+        "Noun",
+        "いい場所を見つけました。<hr class=\"ex-sep\">明日集まる場所と時間を、メールで知らせます。",
+        "いい 場所[ばしょ]を見つけました。<hr class=\"ex-sep\">明日 集[あつ]まる 場所[ばしょ]と時間を、メールで知らせます。",
+        "I found a good place.<hr class=\"ex-sep\">I'll email you the place and time we're meeting tomorrow.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_05740b5960a2a8ec.webp\" alt=\"Illustration of place\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/場\"><span class=\"k-char\">場</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">12</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N3</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">location, place</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ジョウ</span>, <span class=\"k-r\">チョウ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">ば</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/土\">土</a> (tsuchi, earth)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/土\">土</a> soil, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/日\">日</a> day, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/勿\">勿</a> not</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/所\"><span class=\"k-char\">所</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">8</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N3</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">place, extent</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ショ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">ところ</span>, <span class=\"k-r\">どころ</span>, <span class=\"k-r\">とこ</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/戶\">戶</a> (to, door)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/斤\">斤</a> axe, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/戸\">戸</a> door, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/一\">一</a> one, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/尸\">尸</a> corpse</div>\n</div>",
+        "[sound:restored_gtts_f071ed3925d687d7706219c3.mp3]",
+        "<audio src=\"elevenlabs_2619b0b5ce3a81beb04041fc.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_4335134713366ff68d384bf5.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " daily-life JLPT-N4 Noun ",
+      "requested": "場所",
+      "needs_examples": false
+    },
+    {
+      "requested": "濡れる",
+      "fields": [
+        "濡れる",
+        "ぬれる",
+        "to get wet",
+        "Ichidan Verb",
+        "雨で服が濡れました。<hr class=\"ex-sep\">髪が濡れているので、乾かしてから寝ます。",
+        "雨で服が 濡[ぬ]れました。<hr class=\"ex-sep\">髪[かみ]が 濡[ぬ]れているので、 乾[かわ]かしてから寝ます。",
+        "My clothes got wet in the rain.<hr class=\"ex-sep\">My hair is wet, so I'll dry it before going to bed.",
+        "",
+        "",
+        ""
+      ],
+      "tags": " JLPT-N4 emergency-practice added-2026-12-01 ",
+      "source_deck": null,
+      "needs_examples": true
+    },
+    {
+      "requested": "気分",
+      "fields": [
+        "気分",
+        "きぶん",
+        "feeling; mood",
+        "Noun",
+        "今日は気分がいいです。<hr class=\"ex-sep\">気分が悪いので、少し休んでもいいですか。",
+        "今日は 気分[きぶん]がいいです。<hr class=\"ex-sep\">気分[きぶん]が悪いので、少し休んでもいいですか。",
+        "I feel good today.<hr class=\"ex-sep\">I feel unwell, so may I rest for a little while?",
+        "",
+        "",
+        ""
+      ],
+      "tags": " JLPT-N4 emergency-practice added-2026-12-01 ",
+      "source_deck": null,
+      "needs_examples": true
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "案内",
+      "fields": [
+        "案内",
+        "あんない",
+        "guidance; information",
+        "Noun",
+        "駅の案内を見ます。<hr class=\"ex-sep\">友達が来たら、京都を案内してあげるつもりです。",
+        "駅[えき]の 案内[あんない]を見ます。<hr class=\"ex-sep\">友達が来たら、 京都[きょうと]を 案内[あんない]してあげるつもりです。",
+        "I look at the station guide.<hr class=\"ex-sep\">When my friend comes, I plan to show them around Kyoto.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_9194e12141a7c98a.webp\" alt=\"Illustration of guidance; information\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/案\"><span class=\"k-char\">案</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">10</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">plan, suggestion, draft</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">アン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">つくえ</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/木\">木</a> (ki, tree)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/女\">女</a> woman, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/木\">木</a> tree, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/宀\">宀</a> shaped crown</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/内\"><span class=\"k-char\">内</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">4</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">inside, within, between</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ナイ</span>, <span class=\"k-r\">ダイ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">うち</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/冂\">冂</a> (makigamae, (down box))</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/人\">人</a> person, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/冂\">冂</a> upside-down box radical (no. 13)</div>\n</div>",
+        "[sound:restored_gtts_008e1ae9f5a6f72790548566.mp3]",
+        "<audio src=\"elevenlabs_f1399c28fb15df47ef86924f.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_ccbcd1d878bd4e519fa9f038.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " JLPT-N4 Noun travel ",
+      "requested": "案内",
+      "needs_examples": false
+    },
+    {
+      "requested": "用意",
+      "fields": [
+        "用意",
+        "ようい",
+        "preparation; getting ready",
+        "Noun / する-verb",
+        "夕ご飯の用意をしています。<hr class=\"ex-sep\">旅行に行く前に、必要な物を用意しておきます。",
+        "夕ご飯の 用意[ようい]をしています。<hr class=\"ex-sep\">旅行に行く前に、 必要[ひつよう]な物を 用意[ようい]しておきます。",
+        "I'm preparing dinner.<hr class=\"ex-sep\">I'll get the things I need ready before going on the trip.",
+        "",
+        "",
+        ""
+      ],
+      "tags": " JLPT-N4 emergency-practice added-2026-12-01 ",
+      "source_deck": null,
+      "needs_examples": true
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "賛成する",
+      "fields": [
+        "賛成する",
+        "さんせいする",
+        "to agree; approve",
+        "Suru Verb",
+        "その計画に賛成です。<hr class=\"ex-sep\">賛成する人は手を上げてください。",
+        "その 計画[けいかく]に賛成です。<hr class=\"ex-sep\">賛成[さんせい]する人は手を上げてください。",
+        "I agree with that plan.<hr class=\"ex-sep\">Those who agree, please raise your hand.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_d796027308c9c53b.webp\" alt=\"Illustration of to agree (〜に)\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/賛\"><span class=\"k-char\">賛</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">15</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">approve, praise, title or inscription on picture</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">サン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">たす(ける)</span>, <span class=\"k-r\">たた(える)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/貝\">貝</a> (kai, shell)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/貝\">貝</a> shellfish, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/目\">目</a> eye, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/人\">人</a> person, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/大\">大</a> large, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/二\">二</a> two, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/亠\">亠</a> kettle lid radical (no. 8)</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/成\"><span class=\"k-char\">成</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">6</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">turn into, become, get</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">セイ</span>, <span class=\"k-r\">ジョウ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">な(る)</span>, <span class=\"k-r\">な(す)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/戈\">戈</a> (kanohoko, halberd)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/戈\">戈</a> halberd</div>\n</div>",
+        "[sound:restored_gtts_e047b2fc46a2a487e1796d4f.mp3]",
+        "<audio src=\"elevenlabs_b3e8608f05e4c3e90b5f1caa.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_9de8de0d6bca6a5134838ecd.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " daily-life JLPT-N4 verb ",
+      "requested": "賛成",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "挨拶",
+      "fields": [
+        "挨拶",
+        "あいさつ",
+        "greeting",
+        "Noun",
+        "朝の挨拶をします。<hr class=\"ex-sep\">隣に引っ越してきた人が、挨拶に来ました。",
+        "朝[あさ]の 挨拶[あいさつ]をします。<hr class=\"ex-sep\">隣に 引[ひ]っ 越[こ]してきた人が、 挨拶[あいさつ]に来ました。",
+        "I give a morning greeting.<hr class=\"ex-sep\">The person who moved in next door came by to say hello.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_394589454d20ec03.webp\" alt=\"Illustration of greeting\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/挨\"><span class=\"k-char\">挨</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">10</span><span class=\"k-stat-l\">Strokes</span></span></span></div>\n  <div class=\"k-mean\">approach, draw near, push open</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">アイ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">ひら(く)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/手\">手</a> (te, hand)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/矢\">矢</a> dart, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/厶\">厶</a> I, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/扌\">扌</a> hand</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/拶\"><span class=\"k-char\">拶</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">9</span><span class=\"k-stat-l\">Strokes</span></span></span></div>\n  <div class=\"k-mean\">be imminent, draw close</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">サツ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">せま(る)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/手\">手</a> (te, hand)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/巛\">巛</a> curving river radical (no.47), <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/夕\">夕</a> evening, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/扌\">扌</a> hand</div>\n</div>",
+        "[sound:restored_gtts_f00ff98bb6d596ebf2cbd13b.mp3]",
+        "<audio src=\"elevenlabs_7e9db3f68ff8f95a64d8b7ed.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_2a4afe0ed839ebeb2cbcf114.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " greeting JLPT-N4 Noun ",
+      "requested": "挨拶",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "迎える",
+      "fields": [
+        "迎える",
+        "むかえる",
+        "to welcome; greet",
+        "Ichidan Verb",
+        "友達を迎えに行きます。<hr class=\"ex-sep\">みんなで玄関に出て、お客さんを迎えました。",
+        "友達[ともだち]を迎えに行きます。<hr class=\"ex-sep\">みんなで玄関に出て、お 客[きゃく]さんを 迎[むか]えました。",
+        "I go to pick up a friend.<hr class=\"ex-sep\">We all went out to the entrance to welcome the guests.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_b486ccf0df025198.webp\" alt=\"Illustration of to welcome; greet\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/迎\"><span class=\"k-char\">迎</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">7</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">welcome, meet, greet</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ゲイ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">むか(える)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/辵\">辵</a> (shinnyō, walk)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/辶\">辶</a>, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/卩\">卩</a> seal radical (no. 26)</div>\n</div>",
+        "[sound:restored_gtts_4b2f17a4f2aa4818d695b232.mp3]",
+        "<audio src=\"elevenlabs_270ced51a5275e02d2e5595a.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_05082ca50875c7e44106d5ec.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " actions JLPT-N4 verb ",
+      "requested": "迎えて",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "拾う",
+      "fields": [
+        "拾う",
+        "ひろう",
+        "to pick up",
+        "Godan Verb",
+        "ゴミを拾いました。<hr class=\"ex-sep\">駅の前でタクシーを拾いましょう。",
+        "ゴミを拾いました。<hr class=\"ex-sep\">駅の前でタクシーを 拾[ひろ]いましょう。",
+        "I picked up trash.<hr class=\"ex-sep\">Let's catch a taxi in front of the station.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_2d9881354e89df52.webp\" alt=\"Illustration of to pick up\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/拾\"><span class=\"k-char\">拾</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">9</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">pick up, gather, find</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">シュウ</span>, <span class=\"k-r\">ジュウ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">ひろ(う)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/手\">手</a> (te, hand)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/口\">口</a> mouth, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/扌\">扌</a> hand</div>\n</div>",
+        "[sound:restored_gtts_ceeb9c8217b1522904112867.mp3]",
+        "<audio src=\"elevenlabs_419a4119e4ebeb242c107ceb.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_8190757cd98ea66362f4c431.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " actions JLPT-N4 verb ",
+      "requested": "拾って",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "安全",
+      "fields": [
+        "安全",
+        "あんぜん",
+        "safe; safety",
+        "な-Adjective",
+        "この町は安全です。<hr class=\"ex-sep\">安全のために、シートベルトをしてください。",
+        "この 町[まち]は 安全[あんぜん]です。<hr class=\"ex-sep\">安全[あんぜん]のために、シートベルトをしてください。",
+        "This town is safe.<hr class=\"ex-sep\">For your safety, please wear your seat belt.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_bee37d54f5a0d420.webp\" alt=\"Illustration of safe; safety\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/安\"><span class=\"k-char\">安</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">6</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N4</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">relax, cheap, low</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">アン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">やす(い)</span>, <span class=\"k-r\">やす(まる)</span>, <span class=\"k-r\">やす</span>, <span class=\"k-r\">やす(らか)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/宀\">宀</a> (ukammuri, roof)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/女\">女</a> woman, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/宀\">宀</a> shaped crown</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/全\"><span class=\"k-char\">全</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">6</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">whole, entire, all</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ゼン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">まった(く)</span>, <span class=\"k-r\">すべ(て)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/入\">入</a> (iru, enter)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/王\">王</a> king</div>\n</div>",
+        "[sound:restored_gtts_4623010223cf28cf0e5da049.mp3]",
+        "<audio src=\"elevenlabs_243b23a4108b5fde6494dcd4.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_776818f224f2ab529fad6ef4.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " description JLPT-N4 na_adj ",
+      "requested": "安全",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "自由",
+      "fields": [
+        "自由",
+        "じゆう",
+        "free; freedom",
+        "な-Adjective",
+        "自由な時間がほしいです。<hr class=\"ex-sep\">飲み物はあちらにありますので、ご自由にどうぞ。",
+        "自由[じゆう]な 時間[じかん]がほしいです。<hr class=\"ex-sep\">飲み物はあちらにありますので、ご 自由[じゆう]にどうぞ。",
+        "I want free time.<hr class=\"ex-sep\">The drinks are over there, so please help yourself.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_c75d24a0b7356dc8.webp\" alt=\"Illustration of free; freedom\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/自\"><span class=\"k-char\">自</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">6</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N3</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">oneself</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ジ</span>, <span class=\"k-r\">シ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">みずか(ら)</span>, <span class=\"k-r\">おの(ずから)</span>, <span class=\"k-r\">おの(ずと)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/自\">自</a> (mizukara, self)</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/由\"><span class=\"k-char\">由</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">5</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">wherefore, a reason</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ユ</span>, <span class=\"k-r\">ユウ</span>, <span class=\"k-r\">ユイ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">よし</span>, <span class=\"k-r\">よ(る)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/田\">田</a> (ta, field)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> ｜, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/日\">日</a> day, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/田\">田</a> rice field</div>\n</div>",
+        "[sound:restored_gtts_3b6ffd8fa6d5f12ec0448152.mp3]",
+        "<audio src=\"elevenlabs_0ada98ad5c3fb7929fe69415.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_f0d4027955c76d7e3ac758c7.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " description JLPT-N4 na_adj ",
+      "requested": "自由",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N5",
+      "source_word": "入り口",
+      "fields": [
+        "入口",
+        "いりぐち",
+        "entrance",
+        "Noun",
+        "入り口はどこですか。<hr class=\"ex-sep\">入り口はあちらで、出口はこちらです。",
+        "入[い]り 口[ぐち]はどこですか。<hr class=\"ex-sep\">入[い]り 口[ぐち]はあちらで、 出口[でぐち]はこちらです。",
+        "Where is the entrance?<hr class=\"ex-sep\">The entrance is over there, and the exit is this way.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_351a7e37756e6a42.webp\" alt=\"Illustration of entrance\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/入\"><span class=\"k-char\">入</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">2</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N4</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">enter, insert</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ニュウ</span>, <span class=\"k-r\">ジュ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">い(る)</span>, <span class=\"k-r\">い(り)</span>, <span class=\"k-r\">い(れる)</span>, <span class=\"k-r\">い(れ)</span>, <span class=\"k-r\">はい(る)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/入\">入</a> (iru, enter)</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/口\"><span class=\"k-char\">口</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">3</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N4</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">mouth</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">コウ</span>, <span class=\"k-r\">ク</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">くち</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/口\">口</a> (kuchi, mouth)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/囗\">囗</a> box</div>\n</div>",
+        "[sound:n5_wd_c7f72d9f7b1f7a67.mp3]",
+        ""
+      ],
+      "tags": " JLPT-N5 Noun daily-life ",
+      "requested": "入口",
+      "needs_examples": true
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "丁寧",
+      "fields": [
+        "丁寧",
+        "ていねい",
+        "polite; careful",
+        "な-Adjective",
+        "丁寧に説明してください。<hr class=\"ex-sep\">お客さんには丁寧な言葉で話しましょう。",
+        "丁寧[ていねい]に 説明[せつめい]してください。<hr class=\"ex-sep\">お 客[きゃく]さんには 丁寧[ていねい]な言葉で話しましょう。",
+        "Please explain carefully.<hr class=\"ex-sep\">Let's speak to customers in polite language.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_2b90c22b90250deb.webp\" alt=\"Illustration of polite; careful\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/丁\"><span class=\"k-char\">丁</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">2</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N1</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">street, ward, town</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">チョウ</span>, <span class=\"k-r\">テイ</span>, <span class=\"k-r\">チン</span>, <span class=\"k-r\">トウ</span>, <span class=\"k-r\">チ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">ひのと</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/一\">一</a> (ichi, one)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/一\">一</a> one, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/亅\">亅</a> feathered stick</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/寧\"><span class=\"k-char\">寧</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">14</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N1</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">rather, preferably, peaceful</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ネイ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">むし(ろ)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/宀\">宀</a> (ukammuri, roof)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/一\">一</a> one, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/心\">心</a> heart, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/罒\">罒</a> net radical variant (no. 122), <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/亅\">亅</a> feathered stick, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/宀\">宀</a> shaped crown</div>\n</div>",
+        "[sound:restored_gtts_2aca11ef480f4b968761b9fd.mp3]",
+        "<audio src=\"elevenlabs_2362def2a1b6ed71f3c25996.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_f69a3dcd7c26f81b82f2de81.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " description JLPT-N4 na_adj ",
+      "requested": "丁寧",
+      "needs_examples": false
+    },
+    {
+      "requested": "寝坊",
+      "fields": [
+        "寝坊",
+        "ねぼう",
+        "oversleeping; sleeping in",
+        "Noun / する-verb",
+        "今朝は寝坊してしまいました。<hr class=\"ex-sep\">明日は早く出かけるので、寝坊しないようにします。",
+        "今朝は 寝坊[ねぼう]してしまいました。<hr class=\"ex-sep\">明日は早く出かけるので、 寝坊[ねぼう]しないようにします。",
+        "I overslept this morning.<hr class=\"ex-sep\">I'm leaving early tomorrow, so I'll try not to oversleep.",
+        "",
+        "",
+        ""
+      ],
+      "tags": " JLPT-N4 emergency-practice added-2026-12-01 ",
+      "source_deck": null,
+      "needs_examples": true
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "枯れる",
+      "fields": [
+        "枯れる",
+        "かれる",
+        "to wither",
+        "Ichidan Verb",
+        "花が枯れました。<hr class=\"ex-sep\">暑い日が続いて、庭の木が枯れてしまいました。",
+        "花[はな]が枯れました。<hr class=\"ex-sep\">暑い日が 続[つづ]いて、庭の木が 枯[か]れてしまいました。",
+        "The flowers withered.<hr class=\"ex-sep\">After a run of hot days, the tree in the garden withered.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_acd26a57c4c9cf9d.webp\" alt=\"Illustration of to wither\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/枯\"><span class=\"k-char\">枯</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">9</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">wither, die, dry up</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">コ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">か(れる)</span>, <span class=\"k-r\">か(らす)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/木\">木</a> (ki, tree)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/口\">口</a> mouth, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/十\">十</a> ten, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/木\">木</a> tree</div>\n</div>",
+        "[sound:restored_gtts_0ac4c8e5867b7f6b540c5250.mp3]",
+        "<audio src=\"elevenlabs_9618383f6630d23c03d642fb.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_2e755e1cb5ed014e2b9e6213.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " JLPT-N4 nature verb ",
+      "requested": "枯れている",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "腕",
+      "fields": [
+        "腕",
+        "うで",
+        "arm",
+        "Noun",
+        "腕を上げてください。<hr class=\"ex-sep\">荷物が重くて、腕が疲れました。",
+        "腕[うで]を 上[うえ]げてください。<hr class=\"ex-sep\">荷物が重くて、 腕[うで]が疲れました。",
+        "Please raise your arm.<hr class=\"ex-sep\">The luggage was heavy, and my arms got tired.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_3be88036e897c0f3.webp\" alt=\"Illustration of arm\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/腕\"><span class=\"k-char\">腕</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">12</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">arm, ability, talent</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ワン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">うで</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/肉\">肉</a> (niku, meat)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/月\">月</a> month, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/夕\">夕</a> evening, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/卩\">卩</a> seal radical (no. 26), <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/宀\">宀</a> shaped crown</div>\n</div>",
+        "[sound:restored_gtts_11365eb188e0c53bc6ec933e.mp3]",
+        "<audio src=\"elevenlabs_dd0023fb7f38a8aa00ff8dc5.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_6427b9fa5b628b452c16bd18.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " body JLPT-N4 Noun ",
+      "requested": "腕",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "落とす",
+      "fields": [
+        "落とす",
+        "おとす",
+        "to drop",
+        "Godan Verb",
+        "財布を落としました。<hr class=\"ex-sep\">危ないから、スピードを落としてください。",
+        "財布[さいふ]を落としました。<hr class=\"ex-sep\">危ないから、スピードを 落[お]としてください。",
+        "I dropped my wallet.<hr class=\"ex-sep\">It's dangerous, so please slow down.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_1730b58b5b6b63b6.webp\" alt=\"Illustration of to drop\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/落\"><span class=\"k-char\">落</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">12</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">fall, drop, come down</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ラク</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">お(ちる)</span>, <span class=\"k-r\">お(ち)</span>, <span class=\"k-r\">お(とす)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/艸\">艸</a> (kusa, grass)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/口\">口</a> mouth, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/氵\">氵</a> water, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/夂\">夂</a> late, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/⺾\">⺾</a></div>\n</div>",
+        "[sound:restored_gtts_ec30945534281a02946ef150.mp3]",
+        "<audio src=\"elevenlabs_9e8ac40293f9958ec225f94e.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_dae0e601175085567d1535d1.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " actions JLPT-N4 verb ",
+      "requested": "落とす",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "連絡",
+      "fields": [
+        "連絡",
+        "れんらく",
+        "contact; communication",
+        "Noun",
+        "連絡をお待ちしています。<hr class=\"ex-sep\">遅れる時は、必ず連絡してください。",
+        "連絡[れんらく]をお待ちしています。<hr class=\"ex-sep\">遅[おく]れる時は、 必[かなら]ず 連絡[れんらく]してください。",
+        "I await your contact.<hr class=\"ex-sep\">If you're going to be late, be sure to let me know.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_ba32522c0dfb2a09.webp\" alt=\"Illustration of contact; communication\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/連\"><span class=\"k-char\">連</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">10</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">take along, lead, join</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">レン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">つら(なる)</span>, <span class=\"k-r\">つら(ねる)</span>, <span class=\"k-r\">つ(れる)</span>, <span class=\"k-r\">づ(れ)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/辵\">辵</a> (shinnyō, walk)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/辶\">辶</a>, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/車\">車</a> car</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/絡\"><span class=\"k-char\">絡</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">12</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">entwine, coil around, get caught in</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ラク</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">から(む)</span>, <span class=\"k-r\">から(まる)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/糸\">糸</a> (ito, silk)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/口\">口</a> mouth, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/糸\">糸</a> thread, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/幺\">幺</a> short thread radical (no. 52), <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/小\">小</a> little, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/夂\">夂</a> late</div>\n</div>",
+        "[sound:restored_gtts_2c946da691fd1872a336ca23.mp3]",
+        "<audio src=\"elevenlabs_d0ff6f63bf7504ecd0487ce5.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_0266e4e46c47c6f53661599b.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " daily-life JLPT-N4 Noun ",
+      "requested": "連絡",
+      "needs_examples": false
+    }
+  ]
+}

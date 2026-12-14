@@ -1,0 +1,11 @@
+{
+  "word_audio": "gTTS Japanese from normalized Reading; reuse original existing recordings",
+  "example_audio": "ElevenLabs only; independently verify final clips and resolve tail-artifact audit before release",
+  "scope": [
+    "JLPT N4",
+    "Quartet I Vocab",
+    "JLPT N3",
+    "N4 Emergency Practice"
+  ],
+  "user_decision_date": "2026-11-28"
+}

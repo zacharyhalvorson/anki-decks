@@ -1,0 +1,16 @@
+{
+  "package_sha256": "d3c00d2cfd27fe016af6c62d3e5f0d555530addc6208d3d9354e8936e9125dea",
+  "distinct_illustrations": 1134,
+  "backgrounds": [
+    "light",
+    "dark"
+  ],
+  "phone_image_width": 351,
+  "gallery_directory": "_to_delete/n4-repair/gallery",
+  "image_elements_from_package": true,
+  "review_status": "passed",
+  "reviewed_on": "2026-12-14",
+  "reviewed_distinct_illustrations": 1134,
+  "reviewed_background_views": 2268,
+  "review_notes": "Inspected all 32 gallery pages on both backgrounds, showing the actual packaged illustration elements at phone width. Existing accepted artwork is retained; the replaced rise scene was also inspected in complete Recognition and Production cards."
+}

@@ -382,6 +382,9 @@ def reuse_packaged_artwork():
         z.close();c.close()
     original=card_visuals.image_bytes
     def cached(catalog,entry):
+        # A reviewed crop changes the export even when its source PNG is identical.
+        if 'banner_crop' in entry:
+            return original(ROOT/'assets/card-visuals', entry)
         if entry['image'] not in index:return original(catalog,entry)
         path,member,name=index[entry['image']]
         with zipfile.ZipFile(path) as archive:blob=archive.read(member)

@@ -285,6 +285,18 @@
         "ひげ",
         "桜"
       ]
+    },
+    {
+      "deck": "N4 Emergency Practice",
+      "image_production_cards": 2,
+      "english_production_cards": 77,
+      "total_cards": 158,
+      "existing_card_rows_unchanged": true,
+      "schema_unchanged": true,
+      "words": [
+        "石",
+        "本棚"
+      ]
     }
   ]
 }

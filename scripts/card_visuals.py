@@ -3,6 +3,7 @@ import hashlib
 import html
 import json
 import re
+import stat
 import subprocess
 import tempfile
 from pathlib import Path
@@ -26,14 +27,23 @@ def select_visual(general, senses, fields):
 def image_bytes(catalog, entry):
     """Keep original artwork; package a small transparent copy for card display."""
     source = catalog / 'images' / entry['image']
-    digest = hashlib.sha256(source.read_bytes()).hexdigest()[:16]
+    fingerprint = hashlib.sha256(source.read_bytes())
+    crop_args = []
+    if 'banner_crop' in entry:
+        # The transparent source includes safe margins. The card supplies its own.
+        crop_args = ['-crop', *map(str, entry['banner_crop'])]
+        fingerprint.update(' '.join(crop_args).encode('ascii'))
+    digest = fingerprint.hexdigest()[:16]
     optimized = catalog / 'optimized' / (digest + '.webp')
-    if not optimized.exists():
+    # An iCloud placeholder exists on disk but reading it can block indefinitely.
+    # This cache is disposable: regenerate it from the authoritative source PNG.
+    offline = optimized.exists() and bool(getattr(optimized.stat(), 'st_flags', 0) & getattr(stat, 'SF_DATALESS', 0x40000000))
+    if not optimized.exists() or offline:
         optimized.parent.mkdir(exist_ok=True)
         with tempfile.NamedTemporaryFile(dir=optimized.parent, suffix='.tmp.webp', delete=False) as handle:
             temporary = Path(handle.name)
         try:
-            subprocess.run(['cwebp', '-quiet', '-q', '85', '-m', '6',
+            subprocess.run(['cwebp', '-quiet', '-q', '85', '-m', '6', *crop_args,
                             '-resize', '1200', '0', str(source), '-o', str(temporary)], check=True)
             temporary.replace(optimized)
         finally:

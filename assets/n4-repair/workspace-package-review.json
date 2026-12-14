@@ -1,0 +1,50 @@
+{
+  "GENKI I Vocab.apkg": {
+    "sha256": "e2e9513f10c1a63c949577f41334470b9f6b99bb07a59f7dfb45c35581730e43",
+    "notes": 660,
+    "cards": 1320,
+    "media_resolve": true,
+    "two_examples": true,
+    "sqlite_and_zip_integrity": true
+  },
+  "JLPT N4.apkg": {
+    "sha256": "d3c00d2cfd27fe016af6c62d3e5f0d555530addc6208d3d9354e8936e9125dea",
+    "notes": 1150,
+    "cards": 2300,
+    "media_resolve": true,
+    "two_examples": true,
+    "sqlite_and_zip_integrity": true
+  },
+  "JLPT N5.apkg": {
+    "sha256": "d944f4c28b59e9fd764f1fd0d8ac69be242be5c1b02140f17a25ca735e5cf7a2",
+    "notes": 751,
+    "cards": 1502,
+    "media_resolve": true,
+    "two_examples": true,
+    "sqlite_and_zip_integrity": true
+  },
+  "N4 Emergency Practice.apkg": {
+    "sha256": "94562e0317e43bb56d17ba4873b6262378d757c6277a87c4fc46caa917611ac9",
+    "notes": 79,
+    "cards": 158,
+    "media_resolve": true,
+    "two_examples": true,
+    "sqlite_and_zip_integrity": true
+  },
+  "GENKI II Vocab.apkg": {
+    "sha256": "8544a6cc9b0246ab80dd18d5fab1ec7dabfe4c8195c936064576436bc228190c",
+    "notes": 589,
+    "cards": 1178,
+    "media_resolve": true,
+    "two_examples": true,
+    "sqlite_and_zip_integrity": true
+  },
+  "Quartet I Vocab.apkg": {
+    "sha256": "35233f208b176b8d07e91ac9b9875c3def37b97cae6635dd7387f0de6205ab0d",
+    "notes": 175,
+    "cards": 350,
+    "media_resolve": true,
+    "two_examples": true,
+    "sqlite_and_zip_integrity": true
+  }
+}

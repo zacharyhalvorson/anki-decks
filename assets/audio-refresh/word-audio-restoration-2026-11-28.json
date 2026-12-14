@@ -1,0 +1,24 @@
+[
+  {
+    "deck": "JLPT N4",
+    "notes": 1150,
+    "word_clips_changed": 1150,
+    "all_word_audio_byte_identical_to_pre_elevenlabs": true,
+    "example_audio_unchanged": true,
+    "cards_scheduling_templates_content_preserved": true,
+    "source": "git HEAD pre-ElevenLabs export",
+    "sha256": "4500440d35c2f2d101955ce3124d46877a022b53d7660152433a9124bba93155",
+    "size_bytes": 179006670
+  },
+  {
+    "deck": "Quartet I Vocab",
+    "notes": 175,
+    "word_clips_changed": 0,
+    "all_word_audio_byte_identical_to_pre_elevenlabs": true,
+    "example_audio_unchanged": true,
+    "cards_scheduling_templates_content_preserved": true,
+    "source": "git HEAD pre-ElevenLabs export",
+    "sha256": "8be724ceabaed312f2e82c4f6df63c7403775fa31c72eb86dd99b3d41e07bfd2",
+    "size_bytes": 39159578
+  }
+]

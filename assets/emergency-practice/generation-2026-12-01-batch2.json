@@ -1,0 +1,12 @@
+{
+  "word": "米",
+  "reading": "こめ",
+  "meaning": "uncooked rice; rice grains",
+  "image": "emergency-rice-20261201.png",
+  "prompt": "Use case: illustration-story. Create ONE Japanese vocabulary illustration for 米 (こめ), meaning uncooked rice; rice grains. Scene: a small open kraft-paper sack filled with uncooked short-grain white rice, a wooden measuring scoop resting diagonally across the sack mouth and a few loose dry grains beside it. The dry unsteamed grains are unmistakable. No bowl of cooked rice, no steam, no cooked meal. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre and muted blue colors. Clean readable silhouettes and natural proportions. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated centered vignette, whole objects fully visible, at least 15% transparent padding above and below and 10% left and right. Readable at 390 by 130 pixels on white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist or glow. Match the palette, brush texture and rendering of the supplied reference illustration without copying its subject matter. The input PNG is a STYLE REFERENCE only. Answer-side reminder with English question retained.",
+  "tool": "image_gen.imagegen",
+  "references": [
+    "vocab-fdf9d40719eb.png"
+  ],
+  "source": "/Users/zacharyhalvorson/.codex/generated_images/01a234c4-9c91-7eb1-a30f-da457892d392/exec-6fbcb866-03d5-4269-a53a-81ba706cb411.png"
+}

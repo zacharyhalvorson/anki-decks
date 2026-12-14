@@ -1,0 +1,269 @@
+{
+  "requested": [
+    "米",
+    "似る",
+    "おしゃべり",
+    "だけ",
+    "どうやって",
+    "どのぐらい",
+    "どういう",
+    "どう",
+    "ずっと",
+    "きっと",
+    "引っ越し",
+    "くれる",
+    "本だな"
+  ],
+  "skipped": [],
+  "rows": [
+    {
+      "fields": [
+        "米",
+        "こめ",
+        "uncooked rice; rice grains",
+        "Noun",
+        "米を五キロ買いました。<hr class=\"ex-sep\">米を洗ってから、ご飯を炊きます。",
+        "米[こめ]を五キロ買いました。<hr class=\"ex-sep\">米[こめ]を洗ってから、ご飯を 炊[た]きます。",
+        "I bought five kilograms of rice.<hr class=\"ex-sep\">I wash the rice before cooking it.",
+        "",
+        "",
+        ""
+      ],
+      "source_deck": null,
+      "tags": " JLPT-N4 emergency-practice ",
+      "requested": "米",
+      "needs_examples": true
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "似る",
+      "fields": [
+        "似る",
+        "にる",
+        "to resemble",
+        "Ichidan Verb",
+        "父に似ています。<hr class=\"ex-sep\">この二つの漢字は形がよく似ています。",
+        "父[ちち]に似ています。<hr class=\"ex-sep\">この二つの漢字は 形[かたち]がよく 似[に]ています。",
+        "I resemble my father.<hr class=\"ex-sep\">These two kanji look very much alike.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_7c5c070e624c06ae.webp\" alt=\"Illustration of to resemble\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/似\"><span class=\"k-char\">似</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">7</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N2</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">becoming, resemble, counterfeit</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ジ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">に(る)</span>, <span class=\"k-r\">ひ(る)</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/人\">人</a> (hito, man)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/⺅\">⺅</a>, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/人\">人</a> person, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/丶\">丶</a> dot</div>\n</div>",
+        "[sound:restored_gtts_19cd98d14cc93bd1448ef165.mp3]",
+        "<audio src=\"elevenlabs_8d25586c8b58ad88372d3145.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_d6552c84882c3695b4c1e2c0.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " description JLPT-N4 verb ",
+      "requested": "似る",
+      "needs_examples": false
+    },
+    {
+      "fields": [
+        "おしゃべり",
+        "おしゃべり",
+        "chatting; conversation",
+        "Noun / する-verb",
+        "友達とおしゃべりをしました。<hr class=\"ex-sep\">授業中はおしゃべりをしないでください。",
+        "友達とおしゃべりをしました。<hr class=\"ex-sep\">授業中[じゅぎょうちゅう]はおしゃべりをしないでください。",
+        "I chatted with a friend.<hr class=\"ex-sep\">Please don't chat during class.",
+        "",
+        "",
+        ""
+      ],
+      "source_deck": null,
+      "tags": " JLPT-N4 emergency-practice ",
+      "requested": "おしゃべり",
+      "needs_examples": true
+    },
+    {
+      "fields": [
+        "だけ",
+        "だけ",
+        "only; just",
+        "Particle",
+        "りんごを一つだけ買いました。<hr class=\"ex-sep\">今日は日本語だけ勉強します。",
+        "りんごを一つだけ買いました。<hr class=\"ex-sep\">今日は日本語だけ勉強します。",
+        "I bought just one apple.<hr class=\"ex-sep\">I'll study only Japanese today.",
+        "",
+        "",
+        ""
+      ],
+      "source_deck": null,
+      "tags": " JLPT-N4 emergency-practice ",
+      "requested": "だけ",
+      "needs_examples": true
+    },
+    {
+      "source_deck": "GENKI I Vocab",
+      "source_word": "どうやって",
+      "fields": [
+        "どうやって",
+        "どうやって",
+        "how; by what means",
+        "Adverb / Expression",
+        "どうやって学校に行きますか。<hr class=\"ex-sep\">この料理はどうやって作りますか。",
+        "どうやって 学校[がっこう]に 行[い]きますか。<hr class=\"ex-sep\">この 料理[りょうり]はどうやって 作[つく]りますか。",
+        "How do you get to school?<hr class=\"ex-sep\">How do you make this dish?",
+        "",
+        "[sound:genki1_wd_18e086c6cfdfaab2.mp3]",
+        ""
+      ],
+      "tags": " genki-10 adverb-expression ",
+      "requested": "どうやって",
+      "needs_examples": true
+    },
+    {
+      "source_deck": "GENKI I Vocab",
+      "source_word": "どのぐらい",
+      "fields": [
+        "どのぐらい",
+        "どのぐらい",
+        "how much; how long",
+        "Adverb / Expression",
+        "駅までどのぐらいかかりますか。<hr class=\"ex-sep\">どのぐらい日本語を勉強しましたか。",
+        "駅[えき]までどのぐらいかかりますか。<hr class=\"ex-sep\">どのぐらい 日本語[にほんご]を 勉強[べんきょう]しましたか。",
+        "How long does it take to get to the station?<hr class=\"ex-sep\">How long have you studied Japanese?",
+        "",
+        "[sound:genki1_wd_f16effb5893891eb.mp3]",
+        ""
+      ],
+      "tags": " genki-10 adverb-expression ",
+      "requested": "どのぐらい",
+      "needs_examples": true
+    },
+    {
+      "fields": [
+        "どういう",
+        "どういう",
+        "what kind of; what sort of",
+        "Expression",
+        "それはどういう意味ですか。<hr class=\"ex-sep\">どういう仕事をしていますか。",
+        "それはどういう 意味[いみ]ですか。<hr class=\"ex-sep\">どういう仕事をしていますか。",
+        "What does that mean?<hr class=\"ex-sep\">What kind of work do you do?",
+        "",
+        "",
+        ""
+      ],
+      "source_deck": null,
+      "tags": " JLPT-N4 emergency-practice ",
+      "requested": "どういう",
+      "needs_examples": true
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "どう",
+      "fields": [
+        "どう",
+        "どう",
+        "how",
+        "Adverb",
+        "日本語はどうですか。<hr class=\"ex-sep\">この漢字はどう読みますか。",
+        "日本語[にほんご]はどうですか。<hr class=\"ex-sep\">この漢字はどう読みますか。",
+        "How is your Japanese?<hr class=\"ex-sep\">How do you read this kanji?",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_69f0f76d21af51f2.webp\" alt=\"Illustration of how\"></figure>",
+        "[sound:restored_gtts_82c553231faed6c70ef3be4f.mp3]",
+        "<audio src=\"elevenlabs_73d363a0d41a29b68dd7d190.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_f6b6d86c3fa8afdd5519f43e.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " adverb daily-life JLPT-N5 ",
+      "requested": "どう",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "ずっと",
+      "fields": [
+        "ずっと",
+        "ずっと",
+        "much more; always",
+        "Adverb",
+        "ずっと待っていました。<hr class=\"ex-sep\">今年の夏は、去年よりずっと暑いです。",
+        "",
+        "I've been waiting the whole time.<hr class=\"ex-sep\">This summer is much hotter than last year.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_3d693c15f2dfe206.webp\" alt=\"Illustration of for a long time; all the time\"></figure>",
+        "[sound:restored_gtts_8b6dd6a826f376b302829b7c.mp3]",
+        "<audio src=\"elevenlabs_21f5cf421bd6d9cf7285ec64.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_3bdee7152d16e558c544235d.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " adverb description JLPT-N4 ",
+      "requested": "ずっと",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "きっと",
+      "fields": [
+        "きっと",
+        "きっと",
+        "surely; certainly",
+        "Adverb",
+        "きっと大丈夫です。<hr class=\"ex-sep\">山田さんならきっと手伝ってくれると思います。",
+        "きっと 大丈夫[だいじょうぶ]です。<hr class=\"ex-sep\">山田[やまだ]さんならきっと 手伝[てつだ]ってくれると 思[おも]います。",
+        "It's surely okay.<hr class=\"ex-sep\">I'm sure Ms. Yamada would help you.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_e3d751b2e5c844d0.webp\" alt=\"Illustration of surely; certainly\"></figure>",
+        "[sound:restored_gtts_056ee131fb33073f9305ec13.mp3]",
+        "<audio src=\"elevenlabs_7a6c5065b33ce340a77939a6.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_9ed5106e68b0b4fdc1f44dc3.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " adverb description JLPT-N4 ",
+      "requested": "きっと",
+      "needs_examples": false
+    },
+    {
+      "fields": [
+        "引っ越し",
+        "ひっこし",
+        "moving house; relocation",
+        "Noun / する-verb",
+        "引っ越しの準備をしています。<hr class=\"ex-sep\">引っ越しは来週の土曜日です。",
+        "引[ひ]っ 越[こ]しの 準備[じゅんび]をしています。<hr class=\"ex-sep\">引[ひ]っ 越[こ]しは来週の土曜日です。",
+        "I'm preparing to move house.<hr class=\"ex-sep\">The move is next Saturday.",
+        "",
+        "",
+        ""
+      ],
+      "source_deck": null,
+      "tags": " JLPT-N4 emergency-practice ",
+      "requested": "引っ越し",
+      "needs_examples": true
+    },
+    {
+      "source_deck": "JLPT N4",
+      "source_word": "くれる",
+      "fields": [
+        "くれる",
+        "くれる",
+        "to give (to me)",
+        "Ichidan Verb",
+        "母がお金をくれました。<hr class=\"ex-sep\">田中さんが日本語の作文を直してくれました。",
+        "母[はは]が お 金[かね]をくれました。<hr class=\"ex-sep\">田中[たなか]さんが日本語の作文を 直[なお]してくれました。",
+        "My mother gave me money.<hr class=\"ex-sep\">Mr. Tanaka corrected my Japanese essay for me.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_63563425d038d3e9.webp\" alt=\"Illustration of to give (me) (person に thing を)\"></figure>",
+        "[sound:restored_gtts_64884d0a43e1ece45ccec338.mp3]",
+        "<audio src=\"elevenlabs_f3e45b5dd1a37b245c54643b.mp3\" preload=\"none\"></audio><audio src=\"elevenlabs_352bfce54e0f7e50f6b6044e.mp3\" preload=\"none\"></audio>"
+      ],
+      "tags": " actions JLPT-N4 verb ",
+      "requested": "くれる",
+      "needs_examples": false
+    },
+    {
+      "source_deck": "JLPT N5",
+      "source_word": "本棚",
+      "fields": [
+        "本棚",
+        "ほんだな",
+        "bookshelf",
+        "Noun",
+        "本棚に本がたくさんあります。<hr class=\"ex-sep\">辞書は本棚の一番上にあります。",
+        "本棚[ほんだな]に 本[ほん]がたくさんあります。<hr class=\"ex-sep\">辞書[じしょ]は 本棚[ほんだな]の 一番[いちばん] 上[うえ]にあります。",
+        "There are a lot of books on the bookshelf.<hr class=\"ex-sep\">The dictionary is on the very top of the bookshelf.",
+        "<figure class=\"vocab-visual\"><img src=\"vocab_visual_3a7e532beae5432e.webp\" alt=\"Illustration of bookshelf\"></figure><div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/本\"><span class=\"k-char\">本</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">5</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N4</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">book, present, main</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ホン</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">もと</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/木\">木</a> (ki, tree)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/一\">一</a> one, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/木\">木</a> tree</div>\n</div>\n<div class=\"k-brk\">\n  <div class=\"k-head\"><a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji/棚\"><span class=\"k-char\">棚</span></a><span class=\"k-stats\"><span class=\"k-stat\"><span class=\"k-stat-v\">12</span><span class=\"k-stat-l\">Strokes</span></span><span class=\"k-stat\"><span class=\"k-stat-v\">N1</span><span class=\"k-stat-l\">JLPT</span></span></span></div>\n  <div class=\"k-mean\">shelf, ledge, rack</div>\n  <div class=\"k-reading\"><span class=\"k-label\">On:</span> <span class=\"k-r\">ホウ</span></div>\n  <div class=\"k-reading\"><span class=\"k-label\">Kun:</span> <span class=\"k-r\">たな</span>, <span class=\"k-r\">だな</span></div>\n  <div class=\"k-radical\"><span class=\"k-label\">Radical:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/木\">木</a> (ki, tree)</div>\n  <div class=\"k-components\"><span class=\"k-label\">Components:</span> <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/月\">月</a> month, <a class=\"k-link\" href=\"https://nihongo-app.com/dictionary/kanji-element/木\">木</a> tree</div>\n</div>",
+        "[sound:n5_wd_9d007823971401b2.mp3]",
+        ""
+      ],
+      "tags": " JLPT-N5 Noun house ",
+      "requested": "本だな",
+      "needs_examples": true
+    }
+  ],
+  "work_directory": "_to_delete/emergency-extension-2",
+  "audio_report": "assets/emergency-practice/new-audio-2026-12-01-batch2.json",
+  "build_report": "assets/emergency-practice/build-2026-12-01-batch2.json",
+  "kanji_html": {
+    "米": "assets/emergency-practice/new-kanji-2026-12-01-batch2.html"
+  },
+  "expected_notes": 79
+}

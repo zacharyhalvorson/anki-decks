@@ -8,13 +8,20 @@
 - bumps model mod/usn and col.mod so Anki's import picks the change up
 - verifies note count, guids and media references before replacing the deck
 """
-import json, os, re, shutil, sqlite3, sys, time, zipfile, tempfile
+import argparse, json, os, re, shutil, sqlite3, sys, time, zipfile, tempfile
 from card_visuals import apply_visuals, FIGURE, image_bytes, visual_lookup, select_visual
 from pathlib import Path
 import hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DECKS = sys.argv[1:] or ["GENKI I Vocab", "GENKI II Vocab", "JLPT N4", "JLPT N5", "Quartet I Vocab"]  # optional: deck names as arguments
+from emergency_export_guard import check_emergency_exports
+check_emergency_exports(ROOT)
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--templates-only', action='store_true', help='Refresh shared templates while preserving every note field and illustration')
+parser.add_argument('decks', nargs='*', help='Deck names')
+args = parser.parse_args()
+DEFAULT_DECKS = ["GENKI I Vocab", "GENKI II Vocab", "JLPT N4", "JLPT N5", "Quartet I Vocab", "N4 Emergency Practice"]
+DECKS = args.decks or DEFAULT_DECKS  # optional: deck names as arguments
 # The stroke asset is embedded under a content-hashed name (`_kanji_strokes_<md5[:8]>.js`): Anki's import does not
 # reliably replace a media file that already exists under the same name, so a deck imported before kanji were added
 # kept the old file and those kanji fell back to the plain glyph. A new name per content sidesteps that.
@@ -44,7 +51,7 @@ for entry in selection:
     production_rules[key] = filename
 image_production = rd(f"{ROOT}/templates/image_production.js").replace('__IMAGE_PRODUCTION_RULES__', json.dumps(production_rules, ensure_ascii=True).replace('</', '<\\/'))
 report = {'selected_senses':len(selection), 'decks':[]}
-def tmpl(name): return rd(f"{ROOT}/templates/{name}.html").replace("__IMAGE_PRODUCTION__", image_production).replace("__VISUAL_FRONT__", rd(f"{ROOT}/templates/visual_front.js")).replace("__RUNTIME__", runtime).replace("__TAP_GUARD__", tap_guard)
+def tmpl(name): return rd(f"{ROOT}/templates/{name}.html").replace("__WORD_SPELLING__", rd(f"{ROOT}/templates/word_spelling.js")).replace("__IMAGE_PRODUCTION__", image_production).replace("__VISUAL_FRONT__", rd(f"{ROOT}/templates/visual_front.js")).replace("__RUNTIME__", runtime).replace("__TAP_GUARD__", tap_guard)
 afmt = {"Recognition": tmpl("recognition_back"), "Production": tmpl("production_back")}
 qfmt = {"Recognition": tmpl("recognition_front"), "Production": tmpl("production_front")}
 # answer side only: card taps must never trigger AnkiMobile's tap zones there (see templates/tap_guard.js).
@@ -108,7 +115,11 @@ for deck in DECKS:
     for row in eligible:
         assert production_rules['|'.join(row[6].split('\x1f')[:3])] in media.values(), 'Selected prompt media missing'
     now = int(time.time())
-    image_add, illustrated, images_changed = apply_visuals(con, media, ROOT, now)
+    if args.templates_only:
+        image_add, images_changed = {}, 0
+        illustrated = sum(bool(FIGURE.search(row[6])) for row in original_notes)
+    else:
+        image_add, illustrated, images_changed = apply_visuals(con, media, ROOT, now)
     for m in models.values():
         m["css"] = css
         for t in m["tmpls"]:
@@ -199,5 +210,9 @@ for deck in DECKS:
     print(f"ok {deck}: notes={len(after_notes)} media={len(media2)} images={illustrated} (changed {images_changed}, added {len(image_add)}) (+{len(kr_add)} reading clips) asset={ASSET} member={idx} dropped={len(stale)} size={os.path.getsize(src)//1024} KB")
 
 report_path = Path(ROOT) / 'assets/card-visuals/image-production-report.json'
+if args.decks and report_path.exists():
+    previous = json.loads(report_path.read_text())
+    updated = {d['deck']: d for d in report['decks']}
+    report['decks'] = [updated.pop(d['deck'], d) for d in previous['decks']] + list(updated.values())
 report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 print('Image-first Production:', sum(d['image_production_cards'] for d in report['decks']), 'cards across', len(report['decks']), 'decks')

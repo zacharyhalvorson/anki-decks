@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-30",
+  "deck": "N4 Emergency Practice",
+  "notes": 40,
+  "cards": 80,
+  "images_before": 32,
+  "images_after": 40,
+  "new_illustrations": 6,
+  "reused_illustrations": 2,
+  "repaired_words": [
+    "反対",
+    "美しい",
+    "その前の日までに",
+    "どうぞお先に",
+    "すっかり治りました",
+    "片付けなくてもいい",
+    "止める",
+    "割る"
+  ],
+  "existing_32_illustrations_unchanged": true,
+  "all_original_audio_bytes_unchanged": true,
+  "note_guids_and_ids_unchanged": true,
+  "model_and_deck_ids_unchanged": true,
+  "card_rows_and_scheduling_unchanged": true,
+  "legacy_stub_and_meta_unchanged": true,
+  "all_media_references_resolve": true,
+  "unused_non_template_media": [],
+  "two_examples_and_audio_per_note": true,
+  "ten_field_two_template_schema_preserved": true,
+  "package_sha256": "ea7013a18e6898e991dab5bbf34073f03917ed1c81dd2bce8260257712ea92ef",
+  "build": "Shared apply_templates.py using existing reuse_packaged_artwork fallback, preferring all 32 original emergency illustrations; iCloud-only optimized cache avoided.",
+  "sync_source_comparison": "Phone collection downloaded from AnkiWeb: same 40 GUIDs and identical non-artwork fields. Local project and iCloud Documents path are the same directory. GitHub origin/main matches local HEAD; emergency changes are uncommitted.",
+  "browser_validation": {
+    "views": 112,
+    "all_passed": true,
+    "report": "browser-check-2026-11-30.json"
+  },
+  "live_anki_import": {
+    "completed": true,
+    "updated_notes": 8,
+    "unchanged_notes": 32,
+    "learning_progress_imported": false
+  },
+  "ankiweb_upload": "Not completed. User requested stopping sync attempts; the repaired APKG must be opened/imported on the phone to receive the fixes."
+}

@@ -18815,5 +18815,496 @@
     "output": "assets/card-visuals/images/genki1-1902317178550.png",
     "reviewed_light_and_dark": true,
     "question_reviewed": false
+  },
+  {
+    "word": "雲",
+    "reading": "くも",
+    "meaning": "cloud",
+    "image": "n4-emergency-1d67795a2e07-v1.png",
+    "alt": "Three fluffy clouds with blue-gray undersides",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings.",
+    "prompt": "Create ONE Japanese vocabulary illustration for 雲 (くも), cloud. A small cluster of three unmistakable fluffy cumulus clouds, ivory highlights with muted blue-gray undersides and fine pencil contours, no sun, no rain, no ground. Warm hand-painted storybook gouache, fine pencil texture. Wide 3:1 composition with genuine transparent alpha background, isolated compact vignette centered, whole clouds visible with at least 15% transparent padding above/below and 10% left/right. Readable at 390×130 pixels on white and charcoal. No lettering, labels, logos, watermark, opaque background, paper rectangle, halo or mist. Style reference image is only for palette and brush texture, not subject.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "vocab_visual_2fa91aa8eb8b470f.webp"
+    ],
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a204c1-0394-75a3-9b15-e6906e198005/exec-751ebff4-0fae-4ed9-90d9-ac6cae0b0279.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-1d67795a2e07-v1.png",
+    "date": "2026-11-22",
+    "image_sha256": "f17981d5031f4b141f7f4d576d554b45c1f43762d115d5cc311e07c6123dffd8"
+  },
+  {
+    "word": "写す",
+    "reading": "うつす",
+    "meaning": "to copy; to transcribe",
+    "image": "n4-emergency-37008fc17a60-v1.png",
+    "alt": "An adult copies a leaf diagram from a book into a notebook",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, muted blue. Natural adult proportions and anatomically natural hands. Wide 3:1 horizontal composition, genuine transparent alpha, compact isolated vignette only essential props, fully visible centered subjects, at least 15% transparent padding above/below and 10% left/right. Readable at 390×130 on white and charcoal. No text, lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad shadow, halo, mist or glow. Reference supplies style only. Word 写す (うつす), exact meaning to copy; to transcribe. Scene: An adult at a small desk carefully copying a simple outlined leaf diagram from an open book on the left into a notebook on the right, pencil tip on the matching partly finished leaf. Both source and copied shapes large and visible, no actual writing.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "vocab_visual_2fa91aa8eb8b470f.webp"
+    ],
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a204c1-0394-75a3-9b15-e6906e198005/exec-6313d276-5daa-4362-b3f9-456b242e2660.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-37008fc17a60-v1.png",
+    "date": "2026-11-22",
+    "image_sha256": "675b137ddb18caaf011b441947e4f2b676eea134551e5a547292fce2bf26ca11"
+  },
+  {
+    "word": "是非",
+    "reading": "ぜひ",
+    "meaning": "by all means",
+    "image": "n4-emergency-54219abeeea9-v1.png",
+    "alt": "An enthusiastic host warmly encourages a visitor to come inside",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, muted blue. Natural adult proportions and anatomically natural hands. Wide 3:1 horizontal composition, genuine transparent alpha, compact isolated vignette only essential props, fully visible centered subjects, at least 15% transparent padding above/below and 10% left/right. Readable at 390×130 on white and charcoal. No text, lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad shadow, halo, mist or glow. Reference supplies style only. Word 是非 (ぜひ), exact meaning by all means; please do. Scene: An enthusiastic adult host at an open doorway warmly beckoning a visiting adult inside with an open palm, welcoming smile, an inviting small tea table visible just inside. Emphasize eager encouragement, not bowing or a handshake. This is an answer-side reminder for an emphatic invitation, not an image-only question.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "vocab_visual_2fa91aa8eb8b470f.webp"
+    ],
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a204c1-0394-75a3-9b15-e6906e198005/exec-8f396e1c-c355-45f6-a13f-9cd12d2cb9af.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-54219abeeea9-v1.png",
+    "date": "2026-11-22",
+    "image_sha256": "68f768030aecb11a409e9e90207ef7e612deaf489b74e7cb70538f32702f0d1d"
+  },
+  {
+    "word": "見学",
+    "reading": "けんがく",
+    "meaning": "observation visit; educational tour",
+    "image": "n4-emergency-4df5d4b03fd4-v1.png",
+    "alt": "Visitors observe a factory conveyor while a guide explains",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, muted blue. Natural adult proportions and anatomically natural hands. Wide 3:1 horizontal composition, genuine transparent alpha, compact isolated vignette only essential props, fully visible centered subjects, at least 15% transparent padding above/below and 10% left/right. Readable at 390×130 on white and charcoal. No text, lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad shadow, halo, mist or glow. Reference supplies style only. Word 見学 (けんがく), exact meaning observation visit; educational tour. Scene: A factory guide in blue pointing out a simple working conveyor with identical jars, two adult visitors in muted olive and terracotta standing together on the safe side of a low barrier watching attentively. Visitors are observing, not operating machinery or shopping. Compact educational factory tour vignette.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "vocab_visual_2fa91aa8eb8b470f.webp"
+    ],
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a204c1-0394-75a3-9b15-e6906e198005/exec-82e9bc99-561e-4fe0-af30-8deffa683d97.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-4df5d4b03fd4-v1.png",
+    "date": "2026-11-22",
+    "image_sha256": "a6704bbd6623ca601804e458ffe020f72be470b0ad00bb2d27f81d987ef70e7e"
+  },
+  {
+    "word": "工事",
+    "reading": "こうじ",
+    "meaning": "construction work",
+    "image": "n4-emergency-9367c005ae88-v1.png",
+    "alt": "Road construction with a worker, jackhammer, excavator and cones",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, muted blue. Natural anatomy. Wide 3:1 horizontal composition, genuine transparent alpha, compact isolated vignette only essential props, fully visible centered subjects, at least 15% transparent padding above/below and 10% left/right. Readable at 390×130 on white and charcoal. No text, lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad shadow, halo, mist or glow. Reference supplies style only. Word 工事 (こうじ), exact meaning construction work. Scene: A road construction crew: one adult worker in safety helmet and muted orange vest operating a compact jackhammer into a small broken patch of road, one small excavator beside two cones. Clear roadworks, not furniture repair. Only a small isolated road patch, no broad ground.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "vocab_visual_2fa91aa8eb8b470f.webp"
+    ],
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a204c1-0394-75a3-9b15-e6906e198005/exec-854acbd1-d48e-4c55-b226-df02de28597d.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-9367c005ae88-v1.png",
+    "date": "2026-11-22",
+    "image_sha256": "4e94262664372cba75a04620013fc66ae389bc5413632abffac8fae4ce477286"
+  },
+  {
+    "word": "急行",
+    "reading": "きゅうこう",
+    "meaning": "express (train)",
+    "image": "n4-emergency-0fba29b6556a-v1.png",
+    "alt": "An express train passes a small station without stopping",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, muted blue. Natural anatomy. Wide 3:1 horizontal composition, genuine transparent alpha, compact isolated vignette only essential props, fully visible centered subjects, at least 15% transparent padding above/below and 10% left/right. Readable at 390×130 on white and charcoal. No text, lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad shadow, halo, mist or glow. Reference supplies style only. Word 急行 (きゅうこう), exact meaning express train. Scene: A cream and terracotta Japanese express train moving past a small rural station platform without stopping. Train is the dominant focus, platform with a simple bench behind it, subtle motion strokes. No people running, no clocks, no bullet-train nose, no text or station lettering.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "vocab_visual_2fa91aa8eb8b470f.webp"
+    ],
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a204c1-0394-75a3-9b15-e6906e198005/exec-96fad520-1861-48bc-a898-75c2b9b379ff.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-0fba29b6556a-v1.png",
+    "date": "2026-11-22",
+    "image_sha256": "4a85e27d8d3d0417750b79b5b5cf99cbf64cd15a57db8f39eb8c3758611f0e4c"
+  },
+  {
+    "word": "夢",
+    "reading": "ゆめ",
+    "meaning": "dream",
+    "image": "n4-emergency-1544852c3a62-v1.png",
+    "alt": "An awake adult imagines a future career as a singer",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, muted blue. Natural anatomy. Wide 3:1 horizontal composition, genuine transparent alpha, compact isolated vignette only essential props, fully visible centered subjects, at least 15% transparent padding above/below and 10% left/right. Readable at 390×130 on white and charcoal. No text, lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad shadow, halo, mist or glow. Reference supplies style only. Word 夢 (ゆめ), exact meaning dream; aspiration. Scene: An awake thoughtful young adult in olive, hand at chest, looking upward toward a clearly bounded thought bubble showing the same person confidently singing into a microphone on a tiny stage. A hopeful ambition of becoming a singer. No sleeping, bed, moon or stars. Thought bubble ivory inside, rest genuine transparency.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "vocab_visual_2fa91aa8eb8b470f.webp"
+    ],
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a204c1-0394-75a3-9b15-e6906e198005/exec-ed6fd219-a277-4609-93b1-81049e762053.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-1544852c3a62-v1.png",
+    "date": "2026-11-22",
+    "image_sha256": "1b5f6ab35715878ab18048e3bb9a3bbb97332a85eb358ef1de1831608dd6e655"
+  },
+  {
+    "word": "音",
+    "reading": "おと",
+    "meaning": "sound",
+    "image": "n4-emergency-bec69dd92eb8-v1.png",
+    "alt": "A hand lowers the volume of a radio emitting sound waves",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, muted blue. Natural anatomy. Wide 3:1 horizontal composition, genuine transparent alpha, compact isolated vignette only essential props, fully visible centered subjects, at least 15% transparent padding above/below and 10% left/right. Readable at 390×130 on white and charcoal. No text, lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad shadow, halo, mist or glow. Reference supplies style only. Word 音 (おと), exact meaning sound. Scene: A tabletop radio with a prominent round speaker emitting three simple curved ochre sound-wave lines. An adult hand turns the radio volume knob down. Radio is the dominant object, no musical notes, no singing, no headphones, no text. Illustrates audible sound and volume.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "vocab_visual_2fa91aa8eb8b470f.webp"
+    ],
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a204c1-0394-75a3-9b15-e6906e198005/exec-a86af70a-8cfd-4fab-b8fe-a7fa46393ed3.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-bec69dd92eb8-v1.png",
+    "date": "2026-11-22",
+    "image_sha256": "5ef70a3dabf44bbc5889f333d6894882a421cc2aaf7dca7ab408460d215d43d3"
+  },
+  {
+    "word": "その前の日までに",
+    "reading": "そのまえのひまでに",
+    "meaning": "by the day before that",
+    "image": "n4-emergency-repair-0-20261130.png",
+    "alt": "Travel preparation is checked off on the calendar day immediately before the trip",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word その前の日までに (そのまえのひまでに), exact meaning by the day before that. Scene: A small abstract desk-calendar strip of three blank square day panels runs horizontally. The rightmost day panel contains a simple suitcase pictogram, representing the travel day. Immediately to its left, the preceding day panel contains a neatly packed little travel bag with a bold green check mark, representing packing completed by the previous day. A single adult hand checks off that preceding day. The visual relation must clearly be preparation completed BEFORE the event day. Absolutely no dates, numbers, letters or text.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png",
+      "vocab-330471442ce4-v2.png",
+      "vocab-19fa84ad7309.png"
+    ],
+    "reference_usage": "Inspected style examples in conversation context; direct edit references recorded per stage.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-2584be4b-f758-4d6b-a2f3-38034012fa25.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-repair-0-20261130.png",
+    "date": "2026-11-30",
+    "image_sha256": "9e815dea1fa9d3b0d35a25f0a4748b73ae212c2c23c8a47efa0d3ae62cd9cedc",
+    "stages": [
+      {
+        "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word その前の日までに (そのまえのひまでに), exact meaning by the day before that. Scene: A small abstract desk-calendar strip of three blank square day panels runs horizontally. The rightmost day panel contains a simple suitcase pictogram, representing the travel day. Immediately to its left, the preceding day panel contains a neatly packed little travel bag with a bold green check mark, representing packing completed by the previous day. A single adult hand checks off that preceding day. The visual relation must clearly be preparation completed BEFORE the event day. Absolutely no dates, numbers, letters or text.",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-3cca1420-191c-4fec-ad5a-691ba16e2406.png",
+        "role": "initial generation"
+      },
+      {
+        "prompt": "Edit this vocabulary illustration for final Anki card use. Preserve its exact meaning, gouache texture, muted palette, and transparent background. Correct its framing: reduce the ENTIRE illustrated vignette to approximately 60% of its current height, centered in a wide 3:1 TRANSPARENT canvas. Leave a visibly EMPTY TRANSPARENT band at least 15% of total canvas height above and below ALL painted pixels, and 10% at left/right. Do not fill the empty area with color, shadows, checkerboard, texture, or scenery. No object, limb or prop may touch any canvas edge. Do not crop or zoom. Preserve the complete existing subject and essential props, natural hands and no text. ",
+        "reference": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-3cca1420-191c-4fec-ad5a-691ba16e2406.png",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-2584be4b-f758-4d6b-a2f3-38034012fa25.png",
+        "role": "framing edit"
+      }
+    ]
+  },
+  {
+    "word": "どうぞお先に",
+    "reading": "どうぞおさきに",
+    "meaning": "please go ahead (before me)",
+    "image": "n4-emergency-repair-1-20261130.png",
+    "alt": "An adult politely steps aside and gestures for another traveler to go through a doorway first",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word どうぞお先に (どうぞおさきに), exact meaning please go ahead (before me). Scene: Two adult travelers at a minimal open train doorway. A polite adult stands back beside the doorway, smiling and gesturing with an open palm to let the other adult step through the door first. Both complete figures visible, one clear courteous yielding gesture, no crowds, no lettering, no other props.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png",
+      "vocab-330471442ce4-v2.png",
+      "vocab-19fa84ad7309.png"
+    ],
+    "reference_usage": "Inspected style examples in conversation context; direct edit references recorded per stage.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-54e12c16-8c87-41a0-9f5f-ed90965ddd22.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-repair-1-20261130.png",
+    "date": "2026-11-30",
+    "image_sha256": "1ba922610744d8ccc77996272251d5e17a48f4f2f16808426991f838f7359590",
+    "stages": [
+      {
+        "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word どうぞお先に (どうぞおさきに), exact meaning please go ahead (before me). Scene: Two adult travelers at a minimal open train doorway. A polite adult stands back beside the doorway, smiling and gesturing with an open palm to let the other adult step through the door first. Both complete figures visible, one clear courteous yielding gesture, no crowds, no lettering, no other props.",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-904eb379-80c2-42a9-bcdb-c18c1170a075.png",
+        "role": "initial generation"
+      },
+      {
+        "prompt": "Edit this vocabulary illustration for final Anki card use. Preserve its exact meaning, gouache texture, muted palette, and transparent background. Correct its framing: reduce the ENTIRE illustrated vignette to approximately 60% of its current height, centered in a wide 3:1 TRANSPARENT canvas. Leave a visibly EMPTY TRANSPARENT band at least 15% of total canvas height above and below ALL painted pixels, and 10% at left/right. Do not fill the empty area with color, shadows, checkerboard, texture, or scenery. No object, limb or prop may touch any canvas edge. Do not crop or zoom. Preserve the complete existing subject and essential props, natural hands and no text. ",
+        "reference": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-904eb379-80c2-42a9-bcdb-c18c1170a075.png",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-54e12c16-8c87-41a0-9f5f-ed90965ddd22.png",
+        "role": "framing edit"
+      }
+    ]
+  },
+  {
+    "word": "すっかり治りました",
+    "reading": "すっかりなおりました",
+    "meaning": "has completely healed; fully recovered",
+    "image": "n4-emergency-repair-2-20261130.png",
+    "alt": "A recovered adult stands comfortably, with crutches and an ankle bandage set aside",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word すっかり治りました (すっかりなおりました), exact meaning has completely healed; fully recovered. Scene: A cheerful fully recovered adult standing naturally on two healthy bare feet, gently stretching the previously injured ankle without pain. Beside them on a small stool lie a pair of unused crutches and a removed clean ankle bandage. Small green check mark near the healthy ankle. The person is fully clothed in olive shirt and terracotta cropped trousers. Whole person, crutches and stool visible. No visible injury, medical text, hospital, exercise equipment, or extra people.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png",
+      "vocab-330471442ce4-v2.png",
+      "vocab-19fa84ad7309.png"
+    ],
+    "reference_usage": "Inspected style examples in conversation context; direct edit references recorded per stage.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-350798d0-089c-4b7a-93f6-389828b14be4.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-repair-2-20261130.png",
+    "date": "2026-11-30",
+    "image_sha256": "a4c585977f05b03636b16eafd6daf47e8d602b38a5c0a6134eeef04f852282e4",
+    "stages": [
+      {
+        "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word すっかり治りました (すっかりなおりました), exact meaning has completely healed; fully recovered. Scene: A cheerful fully recovered adult standing naturally on two healthy bare feet, gently stretching the previously injured ankle without pain. Beside them on a small stool lie a pair of unused crutches and a removed clean ankle bandage. Small green check mark near the healthy ankle. The person is fully clothed in olive shirt and terracotta cropped trousers. Whole person, crutches and stool visible. No visible injury, medical text, hospital, exercise equipment, or extra people.",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-e19669d4-10cb-4fb3-858d-dc388c7b2dbd.png",
+        "role": "initial generation"
+      },
+      {
+        "prompt": "Edit this vocabulary illustration for final Anki card use. Preserve its exact meaning, gouache texture, muted palette, and transparent background. Correct its framing: reduce the ENTIRE illustrated vignette to approximately 60% of its current height, centered in a wide 3:1 TRANSPARENT canvas. Leave a visibly EMPTY TRANSPARENT band at least 15% of total canvas height above and below ALL painted pixels, and 10% at left/right. Do not fill the empty area with color, shadows, checkerboard, texture, or scenery. No object, limb or prop may touch any canvas edge. Do not crop or zoom. Preserve the complete existing subject and essential props, natural hands and no text. Show a completely healthy, bare ankle and foot; the removed bandage belongs on the stool, never wrapped on the foot. ",
+        "reference": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-e19669d4-10cb-4fb3-858d-dc388c7b2dbd.png",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-2b7c243d-b16f-4691-a8de-b121d49ae532.png",
+        "role": "framing edit"
+      },
+      {
+        "prompt": "Create ONE answer-side Japanese vocabulary mnemonic for すっかり治りました (すっかりなおりました), meaning has completely healed; fully recovered. A smiling healthy adult in an olive shirt, terracotta trousers and two brown walking shoes stands comfortably upright with BOTH feet flat. Beside him a pair of unused crutches leans against a small stool with a removed rolled bandage resting on it. Clear recovered mobility, no injury, nothing wrapped around the body. Whole adult head to shoes and all props fully visible. Warm hand-painted storybook gouache, fine pencil texture, olive terracotta ochre muted blue colors, natural anatomy. Wide 3:1 canvas, scene centered in the MIDDLE 60% of canvas HEIGHT, with at least 20% completely EMPTY TRANSPARENT space above and below; left and right ample transparent space. Genuine transparent alpha cutout, all pixels outside the central man-and-stool isolated vignette fully transparent. No white or gray background, no border, no fog, halo, mist, shading behind scene, floor, shadow, glow, paper rectangle, lettering, labels, numbers, text, logo or watermark. This is a small 390 x 130 answer mnemonic, all subjects centered and complete.",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-b092b79c-45dd-41a8-af5c-ddd88beb546d.png",
+        "role": "clean replacement; rejected prior gradient frame"
+      },
+      {
+        "prompt": "Keep this exact recovered man, crutches, stool and rolled bandage. Change ONLY canvas framing: scale the whole vignette down to SIXTY PERCENT of its current size and center it on a wide 3:1 transparent canvas. Leave the top and bottom FIFTEEN PERCENT of the entire canvas completely empty transparent alpha, and all remaining space outside the subject fully transparent. Remove any stray shadow, halo, mist or gray pixels around the subject. No background, gradient, border, frame, white paint, paper, texture or backdrop anywhere. Do not crop his head or shoes. Do not add objects. Preserve natural face and hands, olive shirt, terracotta trousers and brown shoes. Whole scene fully contained in center of canvas.",
+        "reference": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-b092b79c-45dd-41a8-af5c-ddd88beb546d.png",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-1fed57a3-fb60-46c2-870b-882fb01fd1c1.png",
+        "role": "replacement framing"
+      },
+      {
+        "prompt": "Framing correction ONLY. The whole existing vignette must be made substantially smaller. Keep canvas 2172 by 724 pixels (wide 3:1). Keep every illustrated person and prop together, preserving appearance, pose, colors, gouache texture, and meaning. Fit ALL nontransparent artwork strictly between y=190 and y=530: maximum artwork height 340 pixels, centered horizontally. Top 190 pixels and bottom 194 pixels must be perfectly empty transparent alpha. All remaining canvas around subject also transparent alpha. No crop, no opaque background, no border, no gradient, no shadow, no mist, no halo. Do not enlarge any part. This is a compact tiny isolated illustration with very generous empty space. Preserve complete heads, legs, shoes, fingers and props.",
+        "reference": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-1fed57a3-fb60-46c2-870b-882fb01fd1c1.png",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-a8c28e05-7626-416e-ad6d-94511fc8ad2d.png",
+        "role": "transparent padding"
+      },
+      {
+        "prompt": "Remove the small stray pale marks in all four corners and along all canvas edges. Keep ONLY the central man, stool, crutches and rolled bandage exactly unchanged in position and size. Every pixel outside that single central figure-and-props group must be fully transparent. Do not add, redraw, enlarge, shrink, move or crop the central subject. No background. No border. No frame. No gradient. No decorative marks anywhere. Preserve transparency. This is a pure background/stray-pixel cleanup.",
+        "reference": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-a8c28e05-7626-416e-ad6d-94511fc8ad2d.png",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-350798d0-089c-4b7a-93f6-389828b14be4.png",
+        "role": "remove stray edge marks"
+      }
+    ]
+  },
+  {
+    "word": "片付けなくてもいい",
+    "reading": "かたづけなくてもいい",
+    "meaning": "do not need to put away / tidy up",
+    "image": "n4-emergency-repair-3-20261130.png",
+    "alt": "An adult reassures a companion that craft supplies can remain out on the table",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word 片付けなくてもいい (かたづけなくてもいい), exact meaning do not need to put away / tidy up. Scene: An adult at a small craft table has begun reaching to put away a few colored pencils and an unfinished craft project. Another calm adult raises a gentle relaxed open palm and smiles, granting permission to leave the supplies out. The first adult relaxes their hands away from the project. Only this small table and the two complete seated adults. No dirty mess, no angry stop gesture, no text or symbols.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png",
+      "vocab-330471442ce4-v2.png",
+      "vocab-19fa84ad7309.png"
+    ],
+    "reference_usage": "Inspected style examples in conversation context; direct edit references recorded per stage.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-330df589-040c-43bf-acb4-1a4aeb0ac279.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-repair-3-20261130.png",
+    "date": "2026-11-30",
+    "image_sha256": "6c7cfb3e36dd9f119c018539f8438d3dd49f2862ce51a37a37adc0236e111f64",
+    "stages": [
+      {
+        "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word 片付けなくてもいい (かたづけなくてもいい), exact meaning do not need to put away / tidy up. Scene: An adult at a small craft table has begun reaching to put away a few colored pencils and an unfinished craft project. Another calm adult raises a gentle relaxed open palm and smiles, granting permission to leave the supplies out. The first adult relaxes their hands away from the project. Only this small table and the two complete seated adults. No dirty mess, no angry stop gesture, no text or symbols.",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-ffaca0fb-272c-41a7-9bc4-574d1c7912f7.png",
+        "role": "initial generation"
+      },
+      {
+        "prompt": "Edit this vocabulary illustration for final Anki card use. Preserve its exact meaning, gouache texture, muted palette, and transparent background. Correct its framing: reduce the ENTIRE illustrated vignette to approximately 60% of its current height, centered in a wide 3:1 TRANSPARENT canvas. Leave a visibly EMPTY TRANSPARENT band at least 15% of total canvas height above and below ALL painted pixels, and 10% at left/right. Do not fill the empty area with color, shadows, checkerboard, texture, or scenery. No object, limb or prop may touch any canvas edge. Do not crop or zoom. Restore both seated adults fully with intact legs, feet and chairs, and the complete table, all comfortably inside the central area. The reassuring adult gives gentle permission to leave the craft supplies out, no need to tidy. ",
+        "reference": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-ffaca0fb-272c-41a7-9bc4-574d1c7912f7.png",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-ddb971d4-66f2-4d00-9f2e-90d0452165b3.png",
+        "role": "framing edit"
+      },
+      {
+        "prompt": "Framing correction ONLY. The whole existing vignette must be made substantially smaller. Keep canvas 2172 by 724 pixels (wide 3:1). Keep every illustrated person and prop together, preserving appearance, pose, colors, gouache texture, and meaning. Fit ALL nontransparent artwork strictly between y=190 and y=530: maximum artwork height 340 pixels, centered horizontally. Top 190 pixels and bottom 194 pixels must be perfectly empty transparent alpha. All remaining canvas around subject also transparent alpha. No crop, no opaque background, no border, no gradient, no shadow, no mist, no halo. Do not enlarge any part. This is a compact tiny isolated illustration with very generous empty space. Preserve complete heads, legs, shoes, fingers and props.",
+        "reference": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-ddb971d4-66f2-4d00-9f2e-90d0452165b3.png",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-330df589-040c-43bf-acb4-1a4aeb0ac279.png",
+        "role": "transparent padding"
+      }
+    ]
+  },
+  {
+    "word": "止める",
+    "reading": "とめる",
+    "meaning": "to stop; to park (a vehicle)",
+    "image": "n4-emergency-repair-4-20261130.png",
+    "alt": "A driver with a key stands beside a car parked neatly in a parking bay",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word 止める (とめる), exact meaning to stop; to park (a vehicle). Scene: A compact muted-blue car neatly parked motionless between two short parking-bay lines. Its adult driver has just stepped out beside the closed car door holding a small car key. All four wheels and whole driver visible. No motion lines, no engine exhaust, no traffic lights, no signs, no text, no other vehicles. Focus on intentionally parking the car.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png",
+      "vocab-330471442ce4-v2.png",
+      "vocab-19fa84ad7309.png"
+    ],
+    "reference_usage": "Inspected style examples in conversation context; direct edit references recorded per stage.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-5572ed64-f6e1-4ff3-933e-df6a4c299437.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-repair-4-20261130.png",
+    "date": "2026-11-30",
+    "image_sha256": "0859331c5f8fb7e9b3e77ed6f195d58313e5c8812aa7688b856d8dffb7dd6aad",
+    "stages": [
+      {
+        "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word 止める (とめる), exact meaning to stop; to park (a vehicle). Scene: A compact muted-blue car neatly parked motionless between two short parking-bay lines. Its adult driver has just stepped out beside the closed car door holding a small car key. All four wheels and whole driver visible. No motion lines, no engine exhaust, no traffic lights, no signs, no text, no other vehicles. Focus on intentionally parking the car.",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-8e499cf1-0b8e-4050-893b-7b1bf39aca2a.png",
+        "role": "initial generation"
+      },
+      {
+        "prompt": "Edit this vocabulary illustration for final Anki card use. Preserve its exact meaning, gouache texture, muted palette, and transparent background. Correct its framing: reduce the ENTIRE illustrated vignette to approximately 60% of its current height, centered in a wide 3:1 TRANSPARENT canvas. Leave a visibly EMPTY TRANSPARENT band at least 15% of total canvas height above and below ALL painted pixels, and 10% at left/right. Do not fill the empty area with color, shadows, checkerboard, texture, or scenery. No object, limb or prop may touch any canvas edge. Do not crop or zoom. Preserve the complete existing subject and essential props, natural hands and no text. ",
+        "reference": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-8e499cf1-0b8e-4050-893b-7b1bf39aca2a.png",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-5572ed64-f6e1-4ff3-933e-df6a4c299437.png",
+        "role": "framing edit"
+      }
+    ]
+  },
+  {
+    "word": "割る",
+    "reading": "わる",
+    "meaning": "to break (something brittle); to split",
+    "image": "n4-emergency-repair-5-20261130.png",
+    "alt": "Two hands crack an egg into two shell halves above a mixing bowl",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word 割る (わる), exact meaning to break (something brittle); to split. Scene: Close clear natural adult hands deliberately cracking a brown egg into two separated shell halves above a small terracotta mixing bowl. The yolk and a little egg white fall between the two halves into the bowl. One clean action of splitting a brittle shell; fingers naturally placed; two egg halves and bowl entirely visible; no other utensils, plates, people, or food.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png",
+      "vocab-330471442ce4-v2.png",
+      "vocab-19fa84ad7309.png"
+    ],
+    "reference_usage": "Inspected style examples in conversation context; direct edit references recorded per stage.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-d550fcd8-8f38-47ce-9167-7c7f39e98ca7.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-repair-5-20261130.png",
+    "date": "2026-11-30",
+    "image_sha256": "655ff8e56035bcb1e14a22516edb681fb193f6668160e3ffdaa50d2e59ffd791",
+    "stages": [
+      {
+        "prompt": "Create ONE Japanese vocabulary illustration. Use case: illustration-story. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes, natural proportions and anatomically natural adult hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated vignette with only essential props, whole subjects fully visible and centered, at least 15% transparent padding above and below and 10% left and right. Readable at approximately 390 x 130 pixels on both white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist, or glow. Match the warm storybook rendering of the existing illustrated Japanese vocabulary cards visible in context. This is an answer-side mnemonic; English question is retained. Word 割る (わる), exact meaning to break (something brittle); to split. Scene: Close clear natural adult hands deliberately cracking a brown egg into two separated shell halves above a small terracotta mixing bowl. The yolk and a little egg white fall between the two halves into the bowl. One clean action of splitting a brittle shell; fingers naturally placed; two egg halves and bowl entirely visible; no other utensils, plates, people, or food.",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-9c4ad0ae-a86f-4403-a291-9205906ecf66.png",
+        "role": "initial generation"
+      },
+      {
+        "prompt": "Edit this vocabulary illustration for final Anki card use. Preserve its exact meaning, gouache texture, muted palette, and transparent background. Correct its framing: reduce the ENTIRE illustrated vignette to approximately 60% of its current height, centered in a wide 3:1 TRANSPARENT canvas. Leave a visibly EMPTY TRANSPARENT band at least 15% of total canvas height above and below ALL painted pixels, and 10% at left/right. Do not fill the empty area with color, shadows, checkerboard, texture, or scenery. No object, limb or prop may touch any canvas edge. Do not crop or zoom. Preserve the complete existing subject and essential props, natural hands and no text. ",
+        "reference": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-9c4ad0ae-a86f-4403-a291-9205906ecf66.png",
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-d550fcd8-8f38-47ce-9167-7c7f39e98ca7.png",
+        "role": "framing edit"
+      }
+    ]
+  },
+  {
+    "word": "すっかり治りました",
+    "reading": "すっかりなおりました",
+    "meaning": "has completely healed; fully recovered",
+    "image": "n4-emergency-repair-2-20261130-v2.png",
+    "alt": "A recovered adult stretches a healed leg and sets aside a bandage beside unused crutches",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "prompt": "Edit the first artwork to correct its extremely small subject scale in a Japanese flashcard. Second file provides the intended visible scale and gouache/pencil style. すっかり治りました, has completely healed. Replace the tiny full-length person with a wide intimate scene: a healthy smiling seated adult in olive shirt and rolled-up terracotta trousers confidently stretches out one completely healed bare lower leg sideways, showing his ordinary healthy ankle while he sets aside the now removed rolled bandage on a bench. Frame his whole seated body from head to extended foot in profile. Anatomically natural, believable pose, bare ankle easy to see. Make his face and gesture as readily visible and LARGE as the adult in reference 2. No doctor, no injury, no text. Wide horizontal 3:1 true transparent canvas. Compose the painted group across roughly 65% of canvas width and 70% height, centered, with 15% clear alpha top/bottom. Warm olive, terracotta, ochre, muted blue gouache, expressive adult characters, fine shaded pencil, clean silhouettes. Absolutely clear alpha surrounding the isolated scene, no gradient, border, paper, lettering, haze, shadow or frame. Make the art legible at 390 by 130.",
+    "references": [
+      "n4-emergency-repair-2-20261130.png",
+      "vocab-19fa84ad7309.png"
+    ],
+    "tool": "image_gen.imagegen",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-51bd0bbd-ceab-4143-a5ef-4b4d80a50df9.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-repair-2-20261130-v2.png",
+    "image_sha256": "0ce4225087db14a22e2d625c5878369f3da474a206b218bf4a8aacbbbb7c936a",
+    "processing": "Centered on transparent 3:1 canvas with source safety margins."
+  },
+  {
+    "word": "片付けなくてもいい",
+    "reading": "かたづけなくてもいい",
+    "meaning": "do not need to put away / tidy up",
+    "image": "n4-emergency-repair-3-20261130-v2.png",
+    "alt": "An adult reassures a companion that craft supplies can remain out on the table",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "prompt": "Edit the first artwork to correct its extremely small subject scale in a Japanese flashcard. Second file provides the intended visible scale and gouache/pencil style. 片付けなくてもいい, you don't need to tidy up. Recompose the first reference as a closer, wide view with a useful natural table edge delineating the base, the two adults seated on opposite sides of a broad craft table. One gestures reassuringly that the colored pencils and cut paper may stay out. Heads, hands, and work surface LARGE as the subject in the second reference. Three-quarter view from the front; omit chairs and legs below the table to concentrate on the gesture. No text. Wide horizontal 3:1 true transparent canvas. Compose the painted group across roughly 65% of canvas width and 70% height, centered, with 15% clear alpha top/bottom. Warm olive, terracotta, ochre, muted blue gouache, expressive adult characters, fine shaded pencil, clean silhouettes. Absolutely clear alpha surrounding the isolated scene, no gradient, border, paper, lettering, haze, shadow or frame. Make the art legible at 390 by 130.",
+    "references": [
+      "n4-emergency-repair-3-20261130.png",
+      "vocab-19fa84ad7309.png"
+    ],
+    "tool": "image_gen.imagegen",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a2303c-73b1-7b72-8177-365adca84453/exec-d25db26d-0f3c-4400-af54-c20fa481d14b.png",
+    "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/assets/card-visuals/images/n4-emergency-repair-3-20261130-v2.png",
+    "image_sha256": "2a34cec5e439782d645dd7d1e8f1f5550387d043bbaa2d65ee884d3dc0e7cb39",
+    "processing": "Centered on transparent 3:1 canvas with source safety margins."
+  },
+  {
+    "word": "港",
+    "prompt": "Use case: illustration-story. Create ONE Japanese vocabulary illustration for 港 (みなと), meaning harbor; port. Scene: a compact sheltered harbor, one small moored fishing boat beside a short wooden pier with bollard and rope, a tiny muted blue water patch only under the boat; no wide seascape. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, and muted blue colors. Clean readable silhouettes and natural proportions. Wide 3:1 horizontal composition, genuine transparent alpha background. Compact isolated vignette, essential props only, whole subjects centered and fully visible, 15% transparent padding above/below, 10% left/right. Readable at 390 by 130 on white and charcoal. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad shadow, halo, mist or glow. Match palette, brush texture, rendering of style references without copying subject. This is an answer-side reminder; the port context should be clear. The two input PNGs are style references only.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png",
+      "vocab-330471442ce4-v2.png"
+    ],
+    "image": "emergency-harbor-20261201.png",
+    "output_provenance": "Generated images are saved to /Users/zacharyhalvorson/.codex/generated_images/01a234c4-9c91-7eb1-a30f-da457892d392 as /Users/zacharyhalvorson/.codex/generated_images/01a234c4-9c91-7eb1-a30f-da457892d392/exec-415c68fa-a163-44a4-a249-d63ab4eb269e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a234c4-9c91-7eb1-a30f-da457892d392/exec-415c68fa-a163-44a4-a249-d63ab4eb269e.png"
+  },
+  {
+    "word": "濡れる",
+    "prompt": "Use case: illustration-story. Create ONE Japanese vocabulary illustration for 濡れる (ぬれる), meaning to get wet. Scene: a fully visible adult standing with rain-soaked hair and shirt, dark wet patches on the shoulders and sleeves, a few water drops dripping from cuffs; holding a closed dripping umbrella at their side. Their expressive face conveys the uncomfortable feeling of being wet. Essential details only; no scene-wide rain background, no ground, no puddle. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, muted blue. Natural proportions and hands. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated centered vignette, whole subjects fully visible, at least 15% transparent padding above/below and 10% left/right. Readable at 390 x 130 on white and charcoal. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, floor, broad drop shadow, halo, mist or glow. Match palette, brush texture and rendering of the two input images which are STYLE REFERENCES ONLY, without copying their subjects. This is an answer-side mnemonic with English question retained.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png",
+      "vocab-330471442ce4-v2.png"
+    ],
+    "image": "emergency-wet-20261201.png",
+    "output_provenance": "Generated images are saved to /Users/zacharyhalvorson/.codex/generated_images/01a234c4-9c91-7eb1-a30f-da457892d392 as /Users/zacharyhalvorson/.codex/generated_images/01a234c4-9c91-7eb1-a30f-da457892d392/exec-b6077271-f559-4d04-91f1-4effc484810e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a234c4-9c91-7eb1-a30f-da457892d392/exec-b6077271-f559-4d04-91f1-4effc484810e.png"
+  },
+  {
+    "word": "米",
+    "reading": "こめ",
+    "meaning": "uncooked rice; rice grains",
+    "image": "emergency-rice-20261201.png",
+    "prompt": "Use case: illustration-story. Create ONE Japanese vocabulary illustration for 米 (こめ), meaning uncooked rice; rice grains. Scene: a small open kraft-paper sack filled with uncooked short-grain white rice, a wooden measuring scoop resting diagonally across the sack mouth and a few loose dry grains beside it. The dry unsteamed grains are unmistakable. No bowl of cooked rice, no steam, no cooked meal. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre and muted blue colors. Clean readable silhouettes and natural proportions. Wide 3:1 horizontal composition with genuine transparent alpha background. Compact isolated centered vignette, whole objects fully visible, at least 15% transparent padding above and below and 10% left and right. Readable at 390 by 130 pixels on white and charcoal card backgrounds. No lettering, labels, captions, logos, watermark, opaque background, paper rectangle, scene-wide floor, broad drop shadow, halo, mist or glow. Match the palette, brush texture and rendering of the supplied reference illustration without copying its subject matter. The input PNG is a STYLE REFERENCE only. Answer-side reminder with English question retained.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "vocab-fdf9d40719eb.png"
+    ],
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a234c4-9c91-7eb1-a30f-da457892d392/exec-6fbcb866-03d5-4269-a53a-81ba706cb411.png"
+  },
+  {
+    "key": "curlStone",
+    "prompt": "Create ONE Japanese vocabulary illustration for ストーン (ストーン), meaning curling stone. Scene: one granite curling stone with a terracotta red raised curved handle, alone, three quarter view. This image will be the ONLY question cue: make the stone unmistakable, no other equipment. Warm hand-painted storybook gouache with fine pencil texture; restrained olive, terracotta, ochre, muted blue. Match supplied staircase reference texture and rendering only. Wide 3:1 horizontal composition, genuine transparent alpha background, compact isolated vignette, whole stone visible centered, 15% transparent padding above/below and 10% at sides. Readable 390x130 on white and charcoal. No writing, labels, captions, logos, watermark, opaque background, paper rectangle, floor, broad shadow, halo or glow.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a25630-138f-7570-904a-ed4bbaec9f61/exec-d547198f-5dfe-4008-ad2e-f2a55d534301.png",
+    "accepted": false,
+    "reason": "Revised to improve transparent padding.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png"
+    ]
+  },
+  {
+    "key": "curlComearound",
+    "prompt": "Create ONE Japanese curling vocabulary illustration for カムアラウンド (カムアラウンド), meaning a draw curling around a guard to hide behind it. Small overhead instructional scene on genuine transparent background: yellow-handled guard stone in foreground left of center, red-handled scoring stone behind it to the right inside small house rings. One clear thin curved arrow from far left travels ABOVE and AROUND the yellow guard then curls down to end at red stone. The arrow MUST bypass the guard and stop at red stone, no collisions. No text, labels or numerals. Warm storybook hand-painted gouache with fine pencil texture muted olive terracotta ochre blue, match supplied reference. Wide3:1 horizontal composition, compact vignette within central75%width and60%height with generous transparent margins; no floor rectangle, shadows, glow, haze, paper, logos or watermark. Readable390x130 on light/charcoal. Answer-side mnemonic only.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a25630-138f-7570-904a-ed4bbaec9f61/exec-54b99671-a78b-4f21-8831-50cd607659f5.png",
+    "accepted": false,
+    "reason": "Guard incorrectly depicted inside the house.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png"
+    ]
+  },
+  {
+    "key": "curlComearoundV2",
+    "prompt": "Create ONE Japanese vocabulary illustration for カムアラウンド (カムアラウンド), meaning a curling stone curling around a guard and hiding behind it. A simple overhead movement vignette: yellow-handled guard stone at middle; a red-handled stone behind it at upper-right; a thin terracotta curved arrow starts at lower-left, arcs around the LEFT side of the yellow guard, ends at red stone behind it. NO HOUSE, NO RINGS, NO TARGET, NO FLOOR, NO extra stones. Only two stones and curved path, isolated on genuine transparent alpha. Warm hand-painted storybook gouache fine pencil texture restrained olive terracotta ochre muted blue matching style reference. Wide3:1 canvas entire scene centered in central75%width and60%height, generous transparent margin around all elements. No words, letters, numerals, captions, logos, watermark, haze, glow or shadow. Answer-side mnemonic readable390x130.",
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a25630-138f-7570-904a-ed4bbaec9f61/exec-0a37252f-2884-4978-9ba5-daf8742a10bc.png",
+    "accepted": false,
+    "reason": "Rejected white halo; cleaned in subsequent image edit.",
+    "tool": "image_gen.imagegen",
+    "references": [
+      "stairs-transparent.png"
+    ]
+  },
+  {
+    "word": "上がる",
+    "reading": "あがる",
+    "meaning": "to go up; rise",
+    "image": "n4-rise-20261214.png",
+    "tool": "image_gen.imagegen",
+    "transparent_background": true,
+    "references": [
+      "stairs-transparent.png"
+    ],
+    "source": "/Users/zacharyhalvorson/.codex/generated_images/01a27651-aa18-7b03-8c18-35986070ddbe/exec-34b50125-4be4-4a74-b36e-b3e1722cdd52.png",
+    "sha256": "d6f1e02ebe8e8d38cb398af9300531da491b38aa7a25a619a2f8ed8693c2ece7",
+    "prompt": "Edit the supplied transparent illustration. Keep the adult and staircase exactly as drawn, the same pose, palette, texture and clean transparent background. Change ONLY composition/scale: shrink the entire person-and-stairs group to 70% of its current height, centered vertically and horizontally within the SAME wide 3:1 transparent canvas. Add at least 15% truly transparent empty padding ABOVE THE HEAD and BELOW THE LOWEST STEP. Keep all head/hair, hands, shoes and steps intact. No new painted content, NO background fill/wall/glow/halo/shadow. Output genuine transparent PNG.",
+    "rejected_attempts": [
+      {
+        "source": "/Users/zacharyhalvorson/.codex/generated_images/01a27651-aa18-7b03-8c18-35986070ddbe/exec-cd7ead0c-97c3-4ab9-a944-509c13b85138.png",
+        "reason": "White wall or halo behind subject; failed transparent-isolated-vignette requirement."
+      }
+    ],
+    "initial_prompt": "Create one isolated vocabulary vignette for 上がる (あがる), meaning to go up/rise. Use warm storybook gouache and fine pencil texture matching the attached illustration, in restrained muted blue, olive, ochre, terracotta. A full-body adult in muted blue shirt/olive trousers walking upstairs, side profile facing right, on only three simple wooden steps rising to the right; one foot on lower step and leading foot on next step. Natural posture and intact hands. Keep the staircase low and wide so the whole composition fits a WIDE 3:1 landscape banner with 15 percent empty transparent margin above and below and 10 percent at sides. Absolutely genuine transparency everywhere except the person and steps. NO WALL or white fill behind the person, no white halo, no glow, no background wash, no fog, no paper, no shadow, no opaque rectangle. No arrows, text, labels, symbols or logos. Only paint the adult and three essential steps. Subjects fully inside canvas.",
+    "intermediate_source": "/Users/zacharyhalvorson/.codex/generated_images/01a27651-aa18-7b03-8c18-35986070ddbe/exec-7ecd18b5-c435-4edb-ba7e-3b110372dfd7.png",
+    "edit_reference": "exec-7ecd18b5-c435-4edb-ba7e-3b110372dfd7.png"
   }
 ]

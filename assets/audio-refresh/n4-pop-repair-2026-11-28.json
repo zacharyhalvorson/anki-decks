@@ -1,0 +1,32 @@
+{
+  "source": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/decks/JLPT N4.apkg",
+  "output": "/Users/zacharyhalvorson/Documents/ChatGPT/Japanese Study/work/n3-elevenlabs/JLPT N4 - ElevenLabs.apkg",
+  "notes": 1150,
+  "cards": 2300,
+  "word_references": 1150,
+  "example_references": 2300,
+  "new_audio_files": 2257,
+  "media": 6003,
+  "all_media_resolves": true,
+  "note_identity_preserved": true,
+  "cards_and_scheduling_preserved": true,
+  "templates_and_non_audio_fields_preserved": true,
+  "sha256": "26c3dea04ede5e19a565c19302e6b65983b0602c77bb42f40274248341b5e131",
+  "pronunciation_review": "See separate QA reports; structural validation is not a listening guarantee.",
+  "date": "2026-11-28",
+  "sentences": 2257,
+  "isolated_post_speech_transients_removed": 35,
+  "sensitive_scan_rms_threshold": 0.0003,
+  "remaining_edge_flags": 0,
+  "post_trim_content_checks": 35,
+  "reported_card_replacements": [
+    "椅子 sentence2",
+    "服 sentence1",
+    "服 sentence2"
+  ],
+  "trailing_silence_ms": 300,
+  "limitations": "Automated and waveform checks; no human listening certification or device playback guarantee",
+  "installed_output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/decks/JLPT N4.apkg",
+  "word_audio": "Original gTTS preserved, all1150 verified byte-identical to prior restored export",
+  "live_anki": "Read-only comparison found older chair/服 recordings; no live collection changes or sync"
+}

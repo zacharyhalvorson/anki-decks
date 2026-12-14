@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "notes": 66,
+  "cards": 132,
+  "added_notes": 26,
+  "already_present": [
+    "相談する",
+    "苦い",
+    "割る",
+    "遅刻する"
+  ],
+  "illustrated_notes": 66,
+  "new_artwork": 2,
+  "reused_artwork": 24,
+  "new_individual_elevenlabs_sentences": 18,
+  "reused_verified_n4_sentences": 34,
+  "original_40_notes_unchanged": true,
+  "original_80_card_rows_unchanged": true,
+  "model_and_deck_ids_unchanged": true,
+  "ten_field_two_template_schema_preserved": true,
+  "all_media_resolve": true,
+  "unused_non_template_media": [],
+  "legacy_stub_and_meta_preserved": true,
+  "all_examples_have_elevenlabs_audio": true,
+  "all_furigana_round_trips": true,
+  "new_kanji_stroke_paths": {
+    "濡": 17
+  },
+  "sha256": "83153857120c793633d705a337505daa919eacc8af9dae87e30a2c0e4cedd461",
+  "size_bytes": 24215081,
+  "live_anki_imported": false,
+  "ankiweb_synced": false,
+  "browser_views": 268,
+  "transition_regressions": {
+    "chromium": {
+      "flips": 72,
+      "multiline": 46
+    },
+    "webkit": {
+      "flips": 72,
+      "multiline": 42
+    }
+  },
+  "isolated_audio_tails_remaining": 0,
+  "artwork_review": "All 26 additions inspected in actual packaged cards at 375px width on white and charcoal. Complete subjects, no answer labels, correct matching senses. Contextual scenes retain English questions."
+}

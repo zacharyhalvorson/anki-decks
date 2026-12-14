@@ -79,8 +79,8 @@ def main():
             model['usn'] = -1
             for template in model['tmpls']:
                 stem = template['name'].lower()
-                template['qfmt'] = (ROOT / f'templates/{stem}_front.html').read_text().replace('__VISUAL_FRONT__', (ROOT / 'templates/visual_front.js').read_text())
-                template['afmt'] = (ROOT / f'templates/{stem}_back.html').read_text().replace('__RUNTIME__', runtime).replace('__TAP_GUARD__', guard).replace('_kanji_strokes.js', stroke)
+                template['qfmt'] = (ROOT / f'templates/{stem}_front.html').read_text().replace('__WORD_SPELLING__', (ROOT / 'templates/word_spelling.js').read_text()).replace('__VISUAL_FRONT__', (ROOT / 'templates/visual_front.js').read_text())
+                template['afmt'] = (ROOT / f'templates/{stem}_back.html').read_text().replace('__WORD_SPELLING__', (ROOT / 'templates/word_spelling.js').read_text()).replace('__RUNTIME__', runtime).replace('__TAP_GUARD__', guard).replace('_kanji_strokes.js', stroke)
                 assert '<figure' not in template['qfmt'] and 'KanjiBreakdown' not in template['qfmt']
         con.execute('update col set models=?, mod=?', (json.dumps(models), now * 1000))
         con.commit()

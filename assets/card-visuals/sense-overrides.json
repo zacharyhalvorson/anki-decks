@@ -11,9 +11,15 @@
     "word": "上がる",
     "reading": "あがる",
     "meaning": "to go up; rise",
-    "image": "n4-sense-465-20261103.png",
-    "alt": "A person ascending stairs with an upward arrow",
-    "reason": "Entering an elevator did not clearly show upward movement."
+    "image": "n4-rise-20261214.png",
+    "alt": "An adult stepping naturally upward on three wooden stairs",
+    "reason": "Replaced the awkward stair-climbing pose. Reviewed as an answer-side action reminder; English Production question retained.",
+    "banner_crop": [
+      330,
+      100,
+      1500,
+      500
+    ]
   },
   {
     "word": "開く",
@@ -86,5 +92,161 @@
     "alt": "An adult college student receiving a graded exam paper from a teacher, pleased but natural expression, small classroom desk fragment. The paper has simple check marks only, no letters, numbers or readable text. Illustrates getting a grade in a class, not taking a physical object off a shelf.",
     "reason": "Reviewed as an answer-side mnemonic for to take a class; to get a grade. Contextual scenes retain the English question; complete subjects, readable silhouettes and clean transparency on white and charcoal.",
     "meaning": "to take a class; to get a grade"
+  },
+  {
+    "word": "雲",
+    "reading": "くも",
+    "meaning": "cloud",
+    "image": "n4-emergency-1d67795a2e07-v1.png",
+    "alt": "Three fluffy clouds with blue-gray undersides",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings."
+  },
+  {
+    "word": "写す",
+    "reading": "うつす",
+    "meaning": "to copy; to transcribe",
+    "image": "n4-emergency-37008fc17a60-v1.png",
+    "alt": "An adult copies a leaf diagram from a book into a notebook",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings."
+  },
+  {
+    "word": "是非",
+    "reading": "ぜひ",
+    "meaning": "by all means",
+    "image": "n4-emergency-54219abeeea9-v1.png",
+    "alt": "An enthusiastic host warmly encourages a visitor to come inside",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings."
+  },
+  {
+    "word": "見学",
+    "reading": "けんがく",
+    "meaning": "observation visit; educational tour",
+    "image": "n4-emergency-4df5d4b03fd4-v1.png",
+    "alt": "Visitors observe a factory conveyor while a guide explains",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings."
+  },
+  {
+    "word": "工事",
+    "reading": "こうじ",
+    "meaning": "construction work",
+    "image": "n4-emergency-9367c005ae88-v1.png",
+    "alt": "Road construction with a worker, jackhammer, excavator and cones",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings."
+  },
+  {
+    "word": "急行",
+    "reading": "きゅうこう",
+    "meaning": "express (train)",
+    "image": "n4-emergency-0fba29b6556a-v1.png",
+    "alt": "An express train passes a small station without stopping",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings."
+  },
+  {
+    "word": "夢",
+    "reading": "ゆめ",
+    "meaning": "dream",
+    "image": "n4-emergency-1544852c3a62-v1.png",
+    "alt": "An awake adult imagines a future career as a singer",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings."
+  },
+  {
+    "word": "音",
+    "reading": "おと",
+    "meaning": "sound",
+    "image": "n4-emergency-bec69dd92eb8-v1.png",
+    "alt": "A hand lowers the volume of a radio emitting sound waves",
+    "reason": "Reviewed at phone-card size on light and dark backgrounds. Answer-side mnemonic; English question retained for contextual or abstract meanings."
+  },
+  {
+    "word": "その前の日までに",
+    "reading": "そのまえのひまでに",
+    "meaning": "by the day before that",
+    "image": "n4-emergency-repair-0-20261130.png",
+    "alt": "Travel preparation is checked off on the calendar day immediately before the trip",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "banner_crop": [
+      300,
+      80,
+      1584,
+      528
+    ]
+  },
+  {
+    "word": "どうぞお先に",
+    "reading": "どうぞおさきに",
+    "meaning": "please go ahead (before me)",
+    "image": "n4-emergency-repair-1-20261130.png",
+    "alt": "An adult politely steps aside and gestures for another traveler to go through a doorway first",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "banner_crop": [
+      326,
+      110,
+      1512,
+      504
+    ]
+  },
+  {
+    "word": "すっかり治りました",
+    "reading": "すっかりなおりました",
+    "meaning": "has completely healed; fully recovered",
+    "image": "n4-emergency-repair-2-20261130-v2.png",
+    "alt": "A recovered adult stretches a healed leg and sets aside a bandage beside unused crutches",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "banner_crop": [
+      262,
+      110,
+      2442,
+      814
+    ]
+  },
+  {
+    "word": "片付けなくてもいい",
+    "reading": "かたづけなくてもいい",
+    "meaning": "do not need to put away / tidy up",
+    "image": "n4-emergency-repair-3-20261130-v2.png",
+    "alt": "An adult reassures a companion that craft supplies can remain out on the table",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "banner_crop": [
+      322,
+      118,
+      2460,
+      820
+    ]
+  },
+  {
+    "word": "止める",
+    "reading": "とめる",
+    "meaning": "to stop; to park (a vehicle)",
+    "image": "n4-emergency-repair-4-20261130.png",
+    "alt": "A driver with a key stands beside a car parked neatly in a parking bay",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "banner_crop": [
+      308,
+      92,
+      1554,
+      518
+    ]
+  },
+  {
+    "word": "割る",
+    "reading": "わる",
+    "meaning": "to break (something brittle); to split",
+    "image": "n4-emergency-repair-5-20261130.png",
+    "alt": "Two hands crack an egg into two shell halves above a mixing bowl",
+    "reason": "Reviewed at 390 × 130 on white and charcoal: correct sense, intact subjects, genuine transparency, no lettering or gradient frame. Answer-side mnemonic; English question retained.",
+    "banner_crop": [
+      284,
+      96,
+      1602,
+      534
+    ]
+  },
+  {
+    "word": "〜語",
+    "reading": "〜ご",
+    "meaning": "language of ~",
+    "image": "vocab-1f8c9a2a6484.png",
+    "alt": "Two adults talking, with books and a globe in a shared speech bubble",
+    "reason": "Answer-side reminder for the language suffix; reuses the reviewed language scene from 言葉. Keep the English question because a picture cannot identify the productive suffix."
   }
 ]

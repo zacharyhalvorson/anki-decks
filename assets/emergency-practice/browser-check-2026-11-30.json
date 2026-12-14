@@ -1,0 +1,567 @@
+{
+  "engine": "Chromium",
+  "viewportWidth": 375,
+  "views": 112,
+  "results": [
+    {
+      "label": "N4 Emergency Practice · 以外 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 以外 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 雲 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 雲 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 急行 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 急行 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 写す · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 写す · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 計画 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 計画 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 試合 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 試合 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 夢 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 夢 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 是非 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 是非 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 説明 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 説明 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 誘う · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 誘う · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 比べる · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 比べる · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 留守 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 留守 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 驚く · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 驚く · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 輸入する · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 輸入する · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 音 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 音 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 見学 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 見学 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 飾る · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 飾る · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 工事 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 工事 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 反対 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 反対 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 美しい · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 美しい · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · その前の日までに · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · その前の日までに · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · どうぞお先に · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · どうぞお先に · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · すっかり治りました · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · すっかり治りました · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 片付けなくてもいい · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 片付けなくてもいい · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 石 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 石 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 秋 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 秋 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 眠い · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 眠い · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 乾く · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 乾く · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 熱心 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 熱心 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 相談する · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 相談する · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 運ぶ · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 運ぶ · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 危険 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 危険 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 止める · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 止める · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 出発する · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 出発する · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · うまい · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · うまい · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 褒める · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 褒める · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 親切 · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 親切 · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 苦い · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 苦い · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 割る · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 割る · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 遅刻する · Recognition",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 遅刻する · Production",
+      "mode": "light",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 反対 · Recognition",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 反対 · Production",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 美しい · Recognition",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 美しい · Production",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · その前の日までに · Recognition",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · その前の日までに · Production",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · どうぞお先に · Recognition",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · どうぞお先に · Production",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · すっかり治りました · Recognition",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · すっかり治りました · Production",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 片付けなくてもいい · Recognition",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 片付けなくてもいい · Production",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 止める · Recognition",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 止める · Production",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 割る · Recognition",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 割る · Production",
+      "mode": "dark",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 反対 · Recognition",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 反対 · Production",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 美しい · Recognition",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 美しい · Production",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · その前の日までに · Recognition",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · その前の日までに · Production",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · どうぞお先に · Recognition",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · どうぞお先に · Production",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · すっかり治りました · Recognition",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · すっかり治りました · Production",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 片付けなくてもいい · Recognition",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 片付けなくてもいい · Production",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 止める · Recognition",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 止める · Production",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 割る · Recognition",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "label": "N4 Emergency Practice · 割る · Production",
+      "mode": "reduced",
+      "passed": true
+    }
+  ]
+}

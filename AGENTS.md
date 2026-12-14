@@ -213,6 +213,20 @@ import-merge); the second sentence lives in the same fields, after a separator:
   `_`-prefixed files, which are template assets). Old audio left in the zip
   bloats every import.
 
+## Current example audio for N4 Emergency Practice
+
+Keep exactly one deliverable: `decks/N4 Emergency Practice.apkg`. Update it in
+place; never deliver numbered, dated, or alternate-name Emergency packages.
+Before delivery, run `check_emergency_exports(ROOT)` from
+`scripts/emergency_export_guard.py`. If duplicates appear, compare contents and
+retain the latest verified corrections under the canonical filename, moving
+obsolete exports to `_to_delete/`. Preserve deck ID `1869048000100`, model ID
+`1869048000101`, and all released note GUIDs and card IDs. A duplicate in a live
+Anki collection requires inspecting its cards and review histories separately;
+cleaning export files alone does not merge live decks.
+
+All 158 example sentences use ElevenLabs Japanese speech. Preserve the word recordings. For an exact sentence already in the released N4 deck, reuse its verified example clip. Generate each remaining sentence individually with the Nori or Hiyori voice. Check the final packaged clip against the Japanese sentence and scan for abrupt edges and isolated tail sounds. See `assets/audio-refresh/audio-policy.json` for the other decks using ElevenLabs.
+
 ## Audio conventions (as of Aug 2026)
 
 - ALL audio — word and example sentence — is gTTS Japanese (`gTTS(text, lang="ja")`),
@@ -330,6 +344,34 @@ The two-template, ten-field schema remains unchanged. Production uses an image-o
 
 ## Matching illustrations for future cards
 
+### Required coverage and release gate (December 8, 2026)
+
+For new decks, the normal procedure includes an appropriate answer-side
+illustration on **every note**, including abstract terms and calls where a
+contextual reminder is suitable. Do not silently mark large groups text-only.
+Record an exact-sense decision for each note; any requested exception needs a
+specific reason and Zach's agreement. Reuse a scene only when it meaningfully
+supports that sense; do not attach generic filler just to meet the count.
+Image-only Production remains a separate, stricter review decision.
+
+Before delivering a new or repaired deck:
+
+- Assert source vocabulary keys equal reviewed visual keys and every packaged
+  note contains exactly one resolving illustration. Check the first card in
+  actual new-card order explicitly. Missing or unreviewed artwork blocks release.
+- Render **every note in both templates** from the final package at phone width,
+  in light, dark and reduced-motion modes. Check the image is visible after
+  reveal, media decode, two playable examples, no overflow and answer tap guards.
+- Exercise the normal text/image entrance and image-only reveal transitions in
+  Chromium and WebKit. Assert their shared image/content timing and settled
+  spacing; a static screenshot or a successful build alone is insufficient.
+- Inspect each distinct illustration in the packaged phone-size card on both
+  backgrounds. Save coverage and browser reports against the delivered checksum.
+- Preserve Zach's chosen deck name in both the canonical filename and SQLite
+  deck metadata. A rename must keep model, deck, note and card IDs unchanged.
+
+Never weaken the assertions to get an incomplete deck through release.
+
 Read this section before adding or replacing card artwork. The historical prompts
 are in `assets/card-visuals/generation-prompts.json`; the accepted artwork is
 indexed by `manifest.json`, with exact-sense exceptions in `sense-overrides.json`.
@@ -389,6 +431,7 @@ or new phrase cards. Japanese-to-English Recognition remains unchanged.
 3. Inspect the illustration at card size on light and dark backgrounds. Check
    the intended meaning, obvious target, no answer text, intact subjects, and
    genuine transparency. Inspect the image itself, not just its description.
+   Compare the visible subject with accepted artwork using the **packaged card** at phone width. The image element adds padding of its own. When the canvas contains excessive transparent space, a sense override can specify `banner_crop` as `[left, top, width, height]` in source pixels for the shared WebP conversion. Keep the whole subject inside the 3:1 crop and inspect both backgrounds.
 4. Only after question-side review, add an entry to `image-production.json`
    containing exact `word`, `reading`, `meaning`, `image`, and `image_sha256`
    (SHA-256 of the original PNG bytes). The builder rejects changed artwork
@@ -404,6 +447,8 @@ or new phrase cards. Japanese-to-English Recognition remains unchanged.
    `visual_script_context.cjs`). Build the actual-package browser preview with
    `python3 experiments/image-production/build_packaged.py`. Include the new
    vocabulary in its sample list when inspecting it.
+
+For text prompts, preserve the visible font-size transition and the question’s line breaks together. Recognition uses the same kanji grouping on both sides, with furigana revealed on the answer. The tested cue lays out at its question size and scales into the compact answer slot. Run `scripts/tests/cue_wrap.cjs` after rebuilding the packaged preview, including its `--webkit` run for the iOS rendering engine.
 
 Keep the accepted interaction: image-only question; automatic native word audio
 on reveal; the image shrinks upward while the entire answer block moves upward

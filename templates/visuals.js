@@ -40,16 +40,27 @@
     // Match the question heading's center before moving the entire answer block.
     var heading = content.querySelector(root.classList.contains('prod') ? '.front-english' : '.front-word-ruby');
     var frontSize = root.classList.contains('prod') ? 34 : 46;
-    var targetCenter = root.getBoundingClientRect().top + parseFloat(getComputedStyle(root).paddingTop) + 24 + frontSize * 1.6 / 2 + 8;
+    // Lay out the tested cue at its question size and width throughout the flip.
+    // Only its paint scale changes. Reserve its smaller final height for the answer.
+    var face = document.createElement('span');
+    face.className = 'tested-cue';
+    while (heading.firstChild) face.appendChild(heading.firstChild);
+    heading.appendChild(face);
+    var scale = parseFloat(getComputedStyle(heading).fontSize) / frontSize;
+    face.style.fontSize = frontSize + 'px';
+    face.style.setProperty('--cue-scale', scale);
+    heading.classList.add('cue-slot');
+    function reserveHeight() {
+      var height = face.offsetHeight;
+      heading.style.setProperty('--cue-question-height', height + 'px');
+      heading.style.setProperty('--cue-answer-height', height * scale + 'px');
+    }
+    reserveHeight();
+    if (window.ResizeObserver) new ResizeObserver(reserveHeight).observe(face);
     var headingRect = heading.getBoundingClientRect();
-    // Production starts with the question's actual font metrics. Align its top,
-    // not the center of the smaller final line box (which caused a visible jump).
-    var start = root.classList.contains('prod')
-      ? targetCenter - frontSize * 1.6 / 2 - headingRect.top
-      : targetCenter - headingRect.top - headingRect.height / 2;
-    if (question) start = root.classList.contains('prod')
-      ? question.top - headingRect.top
-      : question.center - headingRect.top - headingRect.height / 2;
+    var questionTop = question ? question.top :
+      root.getBoundingClientRect().top + parseFloat(getComputedStyle(root).paddingTop) + 32;
+    var start = questionTop - headingRect.top;
     root.style.setProperty('--visual-content-start', start + 'px');
     var animateHint = function () {
     if (question && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

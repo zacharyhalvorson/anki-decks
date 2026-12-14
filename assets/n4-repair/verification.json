@@ -1,0 +1,20 @@
+{
+  "package_sha256": "d3c00d2cfd27fe016af6c62d3e5f0d555530addc6208d3d9354e8936e9125dea",
+  "notes": 1150,
+  "cards": 2300,
+  "sentences_audited": 2300,
+  "corrected_notes": 91,
+  "illustrated_notes": 1138,
+  "first_new_card": "おはようございます",
+  "media_resolve": true,
+  "unreferenced_field_media": 0,
+  "furigana_roundtrips": true,
+  "schema_and_tap_guards": true,
+  "baseline_sha256": "a59b14f5db1bca5154002cfb9ffdf6b0ccfbdacd2149344e359891e2dbf4b74b",
+  "identities_and_scheduling_preserved": true,
+  "japanese_english_and_audio_fields_preserved": true,
+  "recording_bytes_preserved": 3381,
+  "stub_and_meta_preserved": true,
+  "existing_audio_defects_queued": 2,
+  "audio_repair_blocker": "ElevenLabs zero remaining credits"
+}

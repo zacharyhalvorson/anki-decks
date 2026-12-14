@@ -1,0 +1,312 @@
+{
+  "米": {
+    "literal": "米",
+    "codepoints": [
+      {
+        "type": "ucs",
+        "value": "7c73"
+      },
+      {
+        "type": "jis208",
+        "value": "1-42-38"
+      }
+    ],
+    "radicals": [
+      {
+        "type": "classical",
+        "value": "119"
+      }
+    ],
+    "stroke_count": 6,
+    "grade": "2",
+    "stroke_miscounts": [],
+    "variants": [],
+    "freq": "61",
+    "rad_names": [],
+    "jlpt": "2",
+    "dic_refs": [
+      {
+        "type": "nelson_c",
+        "value": "3461",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "nelson_n",
+        "value": "4380",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "halpern_njecd",
+        "value": "3529",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "halpern_kkd",
+        "value": "4342",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "halpern_kkld",
+        "value": "2198",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "halpern_kkld_2ed",
+        "value": "2958",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "heisig",
+        "value": "919",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "heisig6",
+        "value": "987",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "gakken",
+        "value": "90",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "oneill_names",
+        "value": "343",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "oneill_kk",
+        "value": "112",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "moro",
+        "value": "26832",
+        "m_vol": "8",
+        "m_page": "0883"
+      },
+      {
+        "type": "henshall",
+        "value": "201",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "sh_kk",
+        "value": "224",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "sh_kk2",
+        "value": "224",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "sakade",
+        "value": "135",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "jf_cards",
+        "value": "803",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "henshall3",
+        "value": "220",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "tutt_cards",
+        "value": "135",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "crowley",
+        "value": "155",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "kanji_in_context",
+        "value": "562",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "busy_people",
+        "value": "3.8",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "kodansha_compact",
+        "value": "1493",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "maniette",
+        "value": "928",
+        "m_vol": "",
+        "m_page": ""
+      }
+    ],
+    "q_codes": [
+      {
+        "type": "skip",
+        "value": "4-6-3",
+        "skip_misclass": ""
+      },
+      {
+        "type": "sh_desc",
+        "value": "6b0.1",
+        "skip_misclass": ""
+      },
+      {
+        "type": "four_corner",
+        "value": "9090.4",
+        "skip_misclass": ""
+      },
+      {
+        "type": "deroo",
+        "value": "1064",
+        "skip_misclass": ""
+      }
+    ],
+    "rm": [
+      {
+        "readings": [
+          {
+            "type": "ja_on",
+            "value": "ベイ",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_on",
+            "value": "マイ",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_on",
+            "value": "メエトル",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_kun",
+            "value": "こめ",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_kun",
+            "value": "よね",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "pinyin",
+            "value": "mi3",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "korean_r",
+            "value": "mi",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "korean_h",
+            "value": "미",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "vietnam",
+            "value": "Mễ",
+            "on_type": "",
+            "r_status": ""
+          }
+        ],
+        "meanings": [
+          {
+            "m_lang": "",
+            "value": "rice"
+          },
+          {
+            "m_lang": "",
+            "value": "USA"
+          },
+          {
+            "m_lang": "",
+            "value": "metre"
+          },
+          {
+            "m_lang": "fr",
+            "value": "grain de riz"
+          },
+          {
+            "m_lang": "fr",
+            "value": "Amérique"
+          },
+          {
+            "m_lang": "fr",
+            "value": "un mètre"
+          },
+          {
+            "m_lang": "es",
+            "value": "arroz"
+          },
+          {
+            "m_lang": "es",
+            "value": "América"
+          },
+          {
+            "m_lang": "es",
+            "value": "arroz (crudo)"
+          },
+          {
+            "m_lang": "pt",
+            "value": "arroz"
+          },
+          {
+            "m_lang": "pt",
+            "value": "EUA"
+          }
+        ]
+      }
+    ],
+    "nanoris": [
+      "は",
+      "べ",
+      "まべ",
+      "め",
+      "よ",
+      "よな",
+      "よの",
+      "よま"
+    ]
+  }
+}

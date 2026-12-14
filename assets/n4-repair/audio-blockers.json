@@ -1,0 +1,27 @@
+{
+  "status": "waiting for December 28 ElevenLabs quota reset",
+  "service_error": "0 credits remaining; each generation failed before producing audio",
+  "policy": "Keep ElevenLabs examples; do not substitute gTTS. Existing recordings retained for the furigana/illustration repair.",
+  "cases": [
+    {
+      "nid": 1776868952163,
+      "word": "弟",
+      "sentence": "弟は十歳です。",
+      "filename": "elevenlabs_3b9ceb37d8b0635f07bc5dc1.mp3",
+      "heard": "おとうとは、じゅうさいです。",
+      "required_tts_text": "弟はじゅっさいです。",
+      "flow_id": "FlXLH7Lp50A7zz5JL7EL",
+      "session_id": "KokVI79bnsb2GQnmm7OJ"
+    },
+    {
+      "nid": 1776868952197,
+      "word": "十",
+      "sentence": "十分待ってください。",
+      "filename": "elevenlabs_df83116716d097bfafea554a.mp3",
+      "heard": "じゅうぶんまってください。",
+      "required_tts_text": "じゅっぷん待ってください。",
+      "flow_id": "6eKhOaSv3PdDpiYl14GM",
+      "session_id": "wEWHadVCnaZlDhu0855M"
+    }
+  ]
+}

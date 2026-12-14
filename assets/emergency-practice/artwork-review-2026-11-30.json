@@ -1,0 +1,157 @@
+{
+  "display_size": [
+    390,
+    130
+  ],
+  "backgrounds": [
+    "white",
+    "#202020"
+  ],
+  "reviewed_new_and_reused_artwork": [
+    {
+      "image": "n4-emergency-repair-0-20261130.png",
+      "width": 2172,
+      "height": 724,
+      "alphaBounds": [
+        608,
+        118,
+        1574,
+        570
+      ],
+      "padding": [
+        0.27992633517495397,
+        0.16298342541436464,
+        0.27486187845303867,
+        0.21132596685082872
+      ],
+      "nontransparentEdgePixels": 0
+    },
+    {
+      "image": "n4-emergency-repair-1-20261130.png",
+      "width": 2172,
+      "height": 724,
+      "alphaBounds": [
+        788,
+        146,
+        1375,
+        578
+      ],
+      "padding": [
+        0.36279926335174956,
+        0.20165745856353592,
+        0.3664825046040516,
+        0.20027624309392264
+      ],
+      "nontransparentEdgePixels": 0
+    },
+    {
+      "image": "n4-emergency-repair-2-20261130.png",
+      "width": 2172,
+      "height": 724,
+      "alphaBounds": [
+        977,
+        205,
+        1205,
+        509
+      ],
+      "padding": [
+        0.4498158379373849,
+        0.28314917127071826,
+        0.4447513812154696,
+        0.2955801104972376
+      ],
+      "nontransparentEdgePixels": 38
+    },
+    {
+      "image": "n4-emergency-repair-3-20261130.png",
+      "width": 2172,
+      "height": 724,
+      "alphaBounds": [
+        867,
+        216,
+        1302,
+        526
+      ],
+      "padding": [
+        0.39917127071823205,
+        0.2983425414364641,
+        0.40009208103130756,
+        0.27209944751381215
+      ],
+      "nontransparentEdgePixels": 0
+    },
+    {
+      "image": "n4-emergency-repair-4-20261130.png",
+      "width": 2172,
+      "height": 724,
+      "alphaBounds": [
+        672,
+        129,
+        1495,
+        572
+      ],
+      "padding": [
+        0.30939226519337015,
+        0.1781767955801105,
+        0.31123388581952116,
+        0.2085635359116022
+      ],
+      "nontransparentEdgePixels": 0
+    },
+    {
+      "image": "n4-emergency-repair-5-20261130.png",
+      "width": 2172,
+      "height": 724,
+      "alphaBounds": [
+        655,
+        133,
+        1513,
+        590
+      ],
+      "padding": [
+        0.30156537753222834,
+        0.18370165745856354,
+        0.3029465930018416,
+        0.18370165745856354
+      ],
+      "nontransparentEdgePixels": 0
+    },
+    {
+      "image": "vocab-edd2d0f97d79.png",
+      "width": 2172,
+      "height": 724,
+      "alphaBounds": [
+        289,
+        46,
+        1859,
+        684
+      ],
+      "padding": [
+        0.13305709023941067,
+        0.06353591160220995,
+        0.143646408839779,
+        0.05386740331491713
+      ],
+      "nontransparentEdgePixels": 10
+    },
+    {
+      "image": "vocab-19fa84ad7309.png",
+      "width": 2172,
+      "height": 724,
+      "alphaBounds": [
+        629,
+        66,
+        1595,
+        681
+      ],
+      "padding": [
+        0.2895948434622468,
+        0.09116022099447514,
+        0.26519337016574585,
+        0.058011049723756904
+      ],
+      "nontransparentEdgePixels": 0
+    }
+  ],
+  "notes": "Inspected actual light/dark composites. New pictures are answer-side mnemonics. Rejected recovery image with gradient frame and superseded framing variants are excluded from the catalog and package. Alpha bounds ignore alpha <= 8 so negligible isolated edge pixels are not treated as opaque backgrounds."
+}

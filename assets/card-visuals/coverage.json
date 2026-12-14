@@ -18447,7 +18447,19 @@
       "language of ~"
     ],
     "decks": [
-      "JLPT N4",
+      "JLPT N4"
+    ],
+    "illustrated": true,
+    "illustration_status": "illustrated",
+    "illustration_reason": "Reuses the reviewed language scene as an answer-side reminder; the question retains English to identify the suffix."
+  },
+  {
+    "word": "〜語",
+    "reading": "〜ご",
+    "meanings": [
+      "language of ~"
+    ],
+    "decks": [
       "JLPT N5"
     ],
     "illustrated": false,

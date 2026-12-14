@@ -2,7 +2,7 @@
 <div class="tap-shield tappable" onclick="void 0"></div>
 <div class="card tappable" data-notap onclick="void 0">
 <div class="word-block tap-play" onclick="event.stopPropagation();var b=this.parentNode.querySelector('.word-audio-hidden a');if(b)b.click();">
-<div class="front-word front-word-ruby"><span class="fw-base">{{Word}}</span><span class="fw-read">{{Reading}}</span></div>
+<div class="front-word front-word-ruby"><span class="word-spelling"><span class="fw-base">{{Word}}</span><span class="fw-read">{{Reading}}</span></span></div>
 <div class="meaning">{{Meaning}}</div>
 </div>
 <div class="word-audio-hidden">{{WordAudio}}</div>
@@ -23,6 +23,7 @@
 <span class="visual-key" hidden>{{Word}}|{{Reading}}</span>
 <span class="dictionary-key" hidden>{{Word}}|{{Reading}}|{{Meaning}}</span>
 <script>
+__WORD_SPELLING__
 __RUNTIME__
 </script>
 <script>

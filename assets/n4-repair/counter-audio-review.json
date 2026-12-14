@@ -1,0 +1,62 @@
+[
+  {
+    "word": "弟",
+    "sentence": "弟は十歳です。",
+    "filename": "elevenlabs_3b9ceb37d8b0635f07bc5dc1.mp3",
+    "kana_transcript": "おとうとは、じゅうさいです。"
+  },
+  {
+    "word": "四",
+    "sentence": "四人で行きます。",
+    "filename": "elevenlabs_4488d0e2d3e151dd6ee06ff5.mp3",
+    "kana_transcript": "よにんでいきます。"
+  },
+  {
+    "word": "七",
+    "sentence": "七時に朝ごはんを食べます。",
+    "filename": "elevenlabs_b2e1830a057d0ad059e72b2a.mp3",
+    "kana_transcript": "しちじにあさごはんをたべます。"
+  },
+  {
+    "word": "十",
+    "sentence": "十分待ってください。",
+    "filename": "elevenlabs_df83116716d097bfafea554a.mp3",
+    "kana_transcript": "じゅうぶんまってください。"
+  },
+  {
+    "word": "零",
+    "sentence": "今日は零度です。",
+    "filename": "elevenlabs_1adb657b24f1669dd689ee19.mp3",
+    "kana_transcript": "きょうはレイドです。"
+  },
+  {
+    "word": "〜本",
+    "sentence": "ペンが三本あります。",
+    "filename": "elevenlabs_52d78f6e69faa438b3683bad.mp3",
+    "kana_transcript": "ペンがさんぼんあります。"
+  },
+  {
+    "word": "〜才",
+    "sentence": "二十才です。",
+    "filename": "elevenlabs_8943a4e9d7f611a18ea70786.mp3",
+    "kana_transcript": "はたちです。"
+  },
+  {
+    "word": "以内",
+    "sentence": "三日以内に返事します。",
+    "filename": "elevenlabs_9ccd97e1966e04b7abd38660.mp3",
+    "kana_transcript": "みっかいないにへんじします。"
+  },
+  {
+    "word": "ページ",
+    "sentence": "十ページを開いてください。",
+    "filename": "elevenlabs_94c5fa59039cb5f6db945168.mp3",
+    "kana_transcript": "じゅっぺいじをひらいてください。"
+  },
+  {
+    "word": "祖父",
+    "sentence": "祖父は八十歳です。",
+    "filename": "elevenlabs_529ea9d2c1e151020ec33176.mp3",
+    "kana_transcript": "ソフは、はちじゅすさいです。"
+  }
+]

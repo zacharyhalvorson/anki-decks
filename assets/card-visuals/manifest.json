@@ -13188,5 +13188,96 @@
     "image": "vocab-f7fe1bc303c9.png",
     "alt": "Illustration of interest",
     "reason": "Reviewed on light and dark at card size for this GENKI sense; answer-side context only. to be interested in ..."
+  },
+  {
+    "word": "入口",
+    "reading": "いりぐち",
+    "image": "vocab-691be13c1052.png",
+    "alt": "Illustration of entrance",
+    "reason": "Matching reuse for 入口; answer-side contextual mnemonic only, English question retained."
+  },
+  {
+    "word": "用意",
+    "reading": "ようい",
+    "image": "vocab-8cd97693900f.png",
+    "alt": "Illustration of preparation",
+    "reason": "Matching reuse for 用意; answer-side contextual mnemonic only, English question retained."
+  },
+  {
+    "word": "寝坊",
+    "reading": "ねぼう",
+    "image": "vocab-d196510b13dd-redraw.png",
+    "alt": "Illustration of to oversleep",
+    "reason": "Matching reuse for 寝坊; answer-side contextual mnemonic only, English question retained."
+  },
+  {
+    "word": "気分",
+    "reading": "きぶん",
+    "image": "vocab-62031944f71f.png",
+    "alt": "Illustration of to feel sick",
+    "reason": "Matching reuse for 気分; answer-side contextual mnemonic only, English question retained."
+  },
+  {
+    "word": "港",
+    "reading": "みなと",
+    "image": "emergency-harbor-20261201.png",
+    "alt": "A fishing boat moored beside a pier in a sheltered harbor",
+    "reason": "Reviewed on white and charcoal at phone size; transparent complete subject, no text. Answer-side reminder; English question retained."
+  },
+  {
+    "word": "濡れる",
+    "reading": "ぬれる",
+    "image": "emergency-wet-20261201.png",
+    "alt": "A rain-soaked adult holding a dripping closed umbrella",
+    "reason": "Reviewed on white and charcoal at phone size; transparent complete subject, no text. Answer-side reminder; English question retained."
+  },
+  {
+    "word": "おしゃべり",
+    "reading": "おしゃべり",
+    "image": "vocab-879369984e95-redraw.png",
+    "alt": "Illustration of conversation",
+    "reason": "Matching answer-side reuse for chatting; conversation. Contextual mnemonic; English question retained."
+  },
+  {
+    "word": "だけ",
+    "reading": "だけ",
+    "image": "vocab-fa42c777e158.png",
+    "alt": "Illustration of one (counter)",
+    "reason": "Matching answer-side reuse for only; just — a single apple. Contextual mnemonic; English question retained."
+  },
+  {
+    "word": "どうやって",
+    "reading": "どうやって",
+    "image": "vocab-23b36025fe28-redraw.png",
+    "alt": "Illustration of method; process; manner",
+    "reason": "Matching answer-side reuse for how; by what means — the steps for making tea. Contextual mnemonic; English question retained."
+  },
+  {
+    "word": "どのぐらい",
+    "reading": "どのぐらい",
+    "image": "vocab-93c7d89e730e.png",
+    "alt": "Illustration of time; hour",
+    "reason": "Matching answer-side reuse for how much; how long — asking about time. Contextual mnemonic; English question retained."
+  },
+  {
+    "word": "どういう",
+    "reading": "どういう",
+    "image": "vocab-40e8aba688ba-redraw.png",
+    "alt": "Illustration of what kind of",
+    "reason": "Matching answer-side reuse for what kind of; what sort of. Contextual mnemonic; English question retained."
+  },
+  {
+    "word": "引っ越し",
+    "reading": "ひっこし",
+    "image": "vocab-fa2867a8f568.png",
+    "alt": "Illustration of to move (house)",
+    "reason": "Matching answer-side reuse for moving house; relocation. Contextual mnemonic; English question retained."
+  },
+  {
+    "word": "米",
+    "reading": "こめ",
+    "image": "emergency-rice-20261201.png",
+    "alt": "An open paper sack of dry uncooked rice with a wooden scoop and loose grains",
+    "reason": "Reviewed as uncooked rice, distinct from cooked ご飯. Complete transparent subject, no text; English question retained."
   }
 ]

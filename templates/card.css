@@ -298,7 +298,7 @@
 /* the back word keeps the front word's exact box (margin 24px/16px, line-height 1.6) so it does not move on flip;
    furigana hangs above the glyphs out of flow, in the leading + top margin */
 .front-word-ruby { position: relative; margin: 24px 0 -10px; line-height: 1.6; }
-.front-word-ruby .fw-base, .front-word-ruby .fk { position: relative; display: inline-block; line-height: 1; }
+.word-spelling .fw-base, .word-spelling .fk { position: relative; display: inline-block; line-height: 1; }
 .front-word-ruby .fw-read, .front-word-ruby .fr { position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%); margin-bottom: 3px; font-size: 0.4em; font-weight: 500; color: #d63964; line-height: 1.2; letter-spacing: 0.02em; white-space: nowrap; }
 .word-block .meaning { margin-bottom: 0; }
 .word-block .meaning { margin-top: 4px; }

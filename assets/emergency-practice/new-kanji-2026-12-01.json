@@ -1,0 +1,194 @@
+{
+  "濡": {
+    "literal": "濡",
+    "codepoints": [
+      {
+        "type": "ucs",
+        "value": "6fe1"
+      },
+      {
+        "type": "jis208",
+        "value": "1-39-8"
+      }
+    ],
+    "radicals": [
+      {
+        "type": "classical",
+        "value": "85"
+      }
+    ],
+    "stroke_count": 17,
+    "grade": "9",
+    "stroke_miscounts": [],
+    "variants": [],
+    "freq": "2260",
+    "rad_names": [],
+    "jlpt": "",
+    "dic_refs": [
+      {
+        "type": "nelson_c",
+        "value": "2723",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "nelson_n",
+        "value": "3365",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "halpern_kkd",
+        "value": "976",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "halpern_kkld_2ed",
+        "value": "709",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "heisig",
+        "value": "2329",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "heisig6",
+        "value": "2419",
+        "m_vol": "",
+        "m_page": ""
+      },
+      {
+        "type": "moro",
+        "value": "18504",
+        "m_vol": "7",
+        "m_page": "0318"
+      }
+    ],
+    "q_codes": [
+      {
+        "type": "skip",
+        "value": "1-3-14",
+        "skip_misclass": ""
+      },
+      {
+        "type": "sh_desc",
+        "value": "3a14.4",
+        "skip_misclass": ""
+      },
+      {
+        "type": "four_corner",
+        "value": "3112.7",
+        "skip_misclass": ""
+      }
+    ],
+    "rm": [
+      {
+        "readings": [
+          {
+            "type": "ja_on",
+            "value": "ジュ",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_on",
+            "value": "ニュ",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_kun",
+            "value": "ぬれ.る",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_kun",
+            "value": "ぬら.す",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_kun",
+            "value": "ぬ.れる",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_kun",
+            "value": "ぬ.らす",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_kun",
+            "value": "うるお.い",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_kun",
+            "value": "うるお.う",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "ja_kun",
+            "value": "うるお.す",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "pinyin",
+            "value": "ru2",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "korean_r",
+            "value": "yu",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "korean_h",
+            "value": "유",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "vietnam",
+            "value": "Nhu",
+            "on_type": "",
+            "r_status": ""
+          },
+          {
+            "type": "vietnam",
+            "value": "Nhi",
+            "on_type": "",
+            "r_status": ""
+          }
+        ],
+        "meanings": [
+          {
+            "m_lang": "",
+            "value": "get wet"
+          },
+          {
+            "m_lang": "",
+            "value": "damp"
+          },
+          {
+            "m_lang": "",
+            "value": "make love"
+          }
+        ]
+      }
+    ],
+    "nanoris": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "word": "上がる",
+  "reading": "あがる",
+  "meaning": "to go up; rise",
+  "source_png": "assets/card-visuals/images/n4-rise-20261214.png",
+  "source_sha256": "d6f1e02ebe8e8d38cb398af9300531da491b38aa7a25a619a2f8ed8693c2ece7",
+  "transparent_alpha": true,
+  "banner_crop": [
+    330,
+    100,
+    1500,
+    500
+  ],
+  "tool": "image_gen.imagegen",
+  "prompt_and_provenance": "assets/card-visuals/generation-prompts.json",
+  "review_status": "passed",
+  "reviewed_on": "2026-12-14",
+  "reviewed_views": [
+    "Recognition light",
+    "Recognition dark",
+    "Production light",
+    "Production dark"
+  ],
+  "review_notes": "Natural stair-climbing adult; both feet on consecutive treads, intact subject, no arrow/text or opaque background. Cropped with the shared conversion to improve phone-size readability. English Production cue retained.",
+  "screenshots": "_to_delete/n4-repair/chromium-screens/*-1776868953031-*.png",
+  "package_sha256": "d3c00d2cfd27fe016af6c62d3e5f0d555530addc6208d3d9354e8936e9125dea"
+}

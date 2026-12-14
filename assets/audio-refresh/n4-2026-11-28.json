@@ -1,0 +1,59 @@
+{
+  "source": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/decks/JLPT N4.apkg",
+  "output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/decks/JLPT N4.apkg",
+  "notes": 1150,
+  "cards": 2300,
+  "word_references": 1150,
+  "example_references": 2300,
+  "new_audio_files": 3404,
+  "media": 6026,
+  "all_media_resolves": true,
+  "note_identity_preserved": true,
+  "cards_and_scheduling_preserved": true,
+  "templates_and_non_audio_fields_preserved": true,
+  "sha256": "26c3dea04ede5e19a565c19302e6b65983b0602c77bb42f40274248341b5e131",
+  "pronunciation_review": "See separate QA reports; structural validation is not a listening guarantee.",
+  "installed_output": "/Users/zacharyhalvorson/Documents/Japanese Study/Anki/decks/JLPT N4.apkg",
+  "release_date": "2026-11-28",
+  "voices": [
+    "Nori — Calm & Conversational",
+    "Hiyori — Calm, Gentle & Warm"
+  ],
+  "review_methods": [
+    "Whisper sentence/word transcription",
+    "Independent Japanese ReazonSpeech checks for remaining word ambiguities",
+    "Linguistic review of standard 言う pronunciation and isolated single-mora lengthening",
+    "MP3 integrity scan and SQLite/media/import identity assertions",
+    "Final per-clip boundary/content validation and isolated terminal burst scan; explicit hash-checked release manifest"
+  ],
+  "limitations": "No human listening certification; local export updated, live Anki not imported or synced.",
+  "boundary_repair": {
+    "date": "2026-11-28",
+    "trigger": "User reported terminal pop in 外国人 second example",
+    "cause": "Batch timestamp boundaries admitted neighboring speech and sometimes misassigned utterances; prior whole-master QA did not validate final cuts",
+    "changed_word_references": 360,
+    "changed_example_references": 2145,
+    "selected_final_unique_audio_files": 3404,
+    "final_edge_flags": 0,
+    "clean_batch_clips_checked": 1385,
+    "independent_boundary_regenerations_checked": 668,
+    "strong_final_clip_checks": 76,
+    "reported_clip_media": "elevenlabs_3c631654aa255ef7aa21b18b.mp3",
+    "validation": "Final clip ASR, shuffled final clips, strong ASR flag resolution, waveform edge/transient scan, content-hash release manifest, SQLite and import-merge invariants",
+    "previous_release_sha256": "b0e5adaaa85638ae38f5937769f8476b68b4ecdfd09746f992e03dcbb2a211a4"
+  },
+  "targeted_followup": {
+    "words": [
+      "午前"
+    ],
+    "examples": [
+      "部屋に机と椅子を置きました。"
+    ],
+    "method": "Independent female v4 takes; two recognizers matched; inspected tail fade and 250ms final silence; final packaged bytes verified",
+    "cause": "User-reported perceptual issues; prior automatic checks were insufficient to explain them"
+  },
+  "word_audio": "Original pre-ElevenLabs gTTS clips restored byte-for-byte",
+  "word_restoration_report": "word-audio-restoration-2026-11-28.json",
+  "sentence_audio_status": "Latest repair installed:35 isolated post-speech transients removed; all2257 finalsentenceclips passed sensitive scan; reimportrequired",
+  "latest_sentence_repair_report": "n4-pop-repair-2026-11-28.json"
+}

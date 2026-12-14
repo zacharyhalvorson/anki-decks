@@ -1,0 +1,44 @@
+{
+  "notes": 79,
+  "cards": 158,
+  "added_notes": 13,
+  "skipped": [],
+  "all_original_notes_unchanged": true,
+  "original_card_rows_unchanged": 132,
+  "original_field_media_hashes_preserved": 264,
+  "schema_and_model_deck_ids_preserved": true,
+  "other_deck_packages_unchanged": true,
+  "legacy_stub_and_meta_unchanged": true,
+  "illustrated_notes": 79,
+  "two_examples_and_elevenlabs_clips_per_note": true,
+  "new_individual_example_recordings": 16,
+  "reused_verified_n4_sentences": 10,
+  "all_media_resolve": true,
+  "unused_non_template_media": [],
+  "new_kanji_stroke_paths": {
+    "米": 6
+  },
+  "isolated_audio_tail_flags": 0,
+  "size_bytes": 26556097,
+  "sha256": "94562e0317e43bb56d17ba4873b6262378d757c6277a87c4fc46caa917611ac9",
+  "live_anki_imported": false,
+  "ankiweb_synced": false,
+  "packaged_browser_views": 210,
+  "new_illustrations": 1,
+  "reused_illustrations": 12,
+  "artwork_review": "All 13 additions inspected on real packaged cards at 375 CSS pixels on white and charcoal; raw rice is distinct from cooked rice. Abstract expressions retain English prompts. Bookshelf retains its previously reviewed image-only prompt.",
+  "transition_checks": {
+    "chromium": {
+      "flips": 72,
+      "multiline": 46
+    },
+    "webkit": {
+      "flips": 72,
+      "multiline": 42
+    },
+    "shared_timeline_and_handoff_checks_passed": true,
+    "reduced_motion_checked": true
+  },
+  "new_artwork": "assets/card-visuals/images/emergency-rice-20261201.png",
+  "new_artwork_sha256": "078b0dae9760376b025600f9198168d871a3e5f95ac1cbf2c52116d579ee514b"
+}
